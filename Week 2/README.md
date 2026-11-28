@@ -127,14 +127,16 @@ Detailed evidence is available in the `screenshots/` folder and `validation_repo
 
 ## Future Work
 
-- Complete final Google OAuth verification.
-- Perform a final end-to-end workflow review.
-- Prepare the project demonstration.
-- Review all Week 2 deliverables before submission.
-
+- Complete the final review of the Week 2 GitHub repository.
+- Verify that all project documentation and evidence are included.
+- Submit the completed project and demonstration recordings.
+- Consider upgrading the Python environment to Python 3.11 or newer for future compatibility.
 ## Conclusion
 
-Week 2 focused on exploring Hermes Agent integration, educational content processing, structured JSON generation, Telegram communication, and human approval workflows.
+Week 2 focused on integrating Hermes Agent with Telegram and Google Drive, connecting an AI model, and processing educational content into structured JSON.
 
-The project demonstrates how these components can work together in a simulated educational content workflow while considering permissions, testing, and security.
+The project successfully demonstrated nine-scene French Letter A extraction, JSON validation, automated testing, Telegram communication, human approval and rejection, Google Drive read-only access, and live AI model inference.
 
+The work also addressed security, permissions, authentication, and technical compatibility considerations.
+
+The project demonstrates how Hermes Agent can support an educational content workflow through AI tools, structured data, and human approval.
