@@ -56,12 +56,10 @@ Google Drive OAuth authentication was also restored using the existing refresh t
 
 ## 6. Remaining Work
 
-- Complete the final review of Hermes Agent integration.
-- Verify the currently configured AI model and authentication method.
-- Review and update project documentation where necessary.
-- Perform final project testing.
-- Prepare the five-minute workflow demonstration.
-
+- Complete the final review of the Week 2 GitHub repository.
+- Confirm that all updated JSON files and documentation are committed.
+- Review the final project deliverables.
+- Submit the completed demonstration recordings and project documentation.
 ## 7. Compatibility Warning
 
 During execution, Google API Core 2.44.0 displayed a FutureWarning because the project currently uses Python 3.10.11.
