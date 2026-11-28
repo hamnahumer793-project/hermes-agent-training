@@ -16,7 +16,7 @@ During Week 2, several technical challenges were encountered while setting up an
 
 **Solution:** The OAuth configuration and authentication status were reviewed. Further verification is still required.
 
-**Result:** An earlier real Google Drive read-only API test succeeded. The latest OAuth status remains pending re-verification.
+**Result:** The OAuth token was successfully refreshed, and a real Google Drive read-only API request returned HTTP 200. The French Letter A PDF was located successfully. No files were uploaded, edited, or deleted. Future access may require token refresh when the access token expires.
 
 ## 3. JSON Structure and Validation
 
@@ -36,11 +36,13 @@ During Week 2, several technical challenges were encountered while setting up an
 
 ## 5. Current Limitations
 
-- Google OAuth requires final verification.
-- No video, image, or audio generation was performed.
-- Google Flow was not used.
-- Full end-to-end integration requires final demonstration and verification.
+- Google OAuth access tokens expire and may need to be refreshed before future API requests.
+- Final submission and demonstration of the completed work remain.
 
 ## Conclusion
 
-The main
+The main Week 2 tasks were completed and tested successfully. These included Telegram communication and approval handling, Google Drive read-only access, French Letter A scene extraction, JSON validation, automated testing, and live AI model inference.
+
+Some limitations remain, including the need to refresh expired OAuth access tokens and the fact that media generation and Google Flow were not used.
+
+The project demonstrates the integration of Hermes Agent with the required services while maintaining appropriate access permissions and validation checks.
