@@ -1,22 +1,36 @@
-# Week 2 – French Letter A Extraction Workflow
+## Week 2 – Hermes Agent Integration
 
-This folder contains the work completed for Week 2 of the Hermes Agent training task.
+### Project Overview
+This week focused on integrating Hermes Desktop with Google Drive, structured JSON data, and Telegram to support a simulated educational video approval workflow.
 
-## Objectives
-- Extract all nine scenes from the French Letter A lesson in Google Docs.
-- Preserve the original French narration, visual descriptions, scene order, and durations.
-- Generate structured JSON output.
-- Validate the JSON using a schema.
-- Run automated tests.
-- Demonstrate the workflow using Hermes Agent.
+### Completed Tasks
+- Set up and tested Hermes Desktop.
+- Configured Google Drive API access with read-only permissions.
+- Extracted and structured nine French Letter A lesson scenes.
+- Created JSON files following the required project structure.
+- Validated the JSON data and ran automated tests.
+- Integrated Telegram with Hermes for two-way communication.
+- Implemented a simulated approval and rejection workflow.
+- Tested authorization to prevent unauthorized approval responses.
 
-## Project Files
-Project scripts, JSON outputs, validation documentation, prompts, and screenshots will be organized here.
+### French Letter A Lesson
+- Total scenes: 9
+- Total duration: 82 seconds
+- Language: French
+- Status: Simulated
 
-## Validation Results
-- Scene extraction: Passed
-- JSON Schema validation: Passed
-- Automated tests: 2 passed
+### Testing Results
+- JSON schema validation: Passed.
+- Automated tests: Passed.
+- Telegram message delivery: Verified.
+- Telegram approval and rejection: Tested.
+- Unauthorized-user protection: Tested.
 
-## Status
-The extraction and validation workflow has been tested successfully. GitHub documentation and the screen recording are remaining tasks.
+### Limitations and Pending Work
+- Google OAuth requires a final connection verification.
+- No images, audio, or videos were generated.
+- Google Flow was not used.
+- Full end-to-end integration and demonstration evidence require final verification.
+
+### Security
+Sensitive credentials, API keys, OAuth tokens, and private configuration files are excluded from the repository.
