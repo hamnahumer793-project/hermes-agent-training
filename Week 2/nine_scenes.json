@@ -1,0 +1,73 @@
+{
+    "class": "CP1",
+    "subject": "French",
+    "lesson": "Letter A",
+    "language": "fr",
+    "learning_objective": "Introduce the letter A and help children recognize its name and sound.",
+    "status": "SIMULATED",
+    "scenes": [
+        {
+            "id": "CP1-LECTURE-A-001",
+            "title": "Introduction",
+            "prompt": "Animation 2D cartoon, style livre scolaire africain, classe africaine colorée et ensoleillée. La maîtresse en pagne wax, les petits élèves Kofi et Adjoua (assis, attentifs) La maîtresse en pagne wax entre avec un grand sourire. Le tableau noir s'illumine d'étincelles magiques. Les petits élèves Kofi et Adjoua sont assis, attentifs.",
+            "voiceover": "« Bienvenue les enfants ! Aujourd'hui, on apprend une lettre magique : la lettre A ! »",
+            "duration_seconds": 8
+        },
+        {
+            "id": "CP1-LECTURE-A-002",
+            "title": "La lettre A vivante",
+            "prompt": "Animation 2D cartoon, style livre scolaire africain. Classe ensoleillée. La lettre A vivante (personnage vivant avec des yeux et un sourire) Une grande lettre A colorée apparaît sur le tableau, devient un personnage vivant avec des yeux et un sourire, et saute joyeusement.",
+            "voiceover": "« Coucou ! Je suis la lettre A ! »",
+            "duration_seconds": 8
+        },
+        {
+            "id": "CP1-LECTURE-A-003",
+            "title": "Le son",
+            "prompt": "Animation 2D cartoon, style livre scolaire africain. Classe ensoleillée. La lettre A vivante, les élèves Kofi et Adjoua La lettre A vivante brille fort et ouvre grand la bouche, des ondes sonores colorées sortent. Les élèves Kofi et Adjoua répètent en ouvrant la bouche.",
+            "voiceover": "« Je chante : AAAAA ! Répétez avec moi : aaaaa ! »",
+            "duration_seconds": 8
+        },
+        {
+            "id": "CP1-LECTURE-A-004",
+            "title": "Mot 1 : Ananas",
+            "prompt": "Animation 2D cartoon, style livre scolaire africain. Classe ensoleillée. Un gros ananas, la lettre A vivante, la maîtresse en pagne wax Un gros ananas apparaît à côté de la lettre A vivante et brille doucement. La maîtresse en pagne wax le montre.",
+            "voiceover": "« A comme Ananas ! Aaa-nanas. On entend aaa au début ! »",
+            "duration_seconds": 10
+        },
+        {
+            "id": "CP1-LECTURE-A-005",
+            "title": "Mot 2 : Avion",
+            "prompt": "Animation 2D cartoon, style livre scolaire africain. Classe ensoleillée. Un avion souriant, la lettre A vivante, la maîtresse Un avion souriant traverse un ciel ensoleillé, à côté de la lettre A vivante. La maîtresse le montre.",
+            "voiceover": "« A comme Avion ! Aaa-vion. Encore aaa ! »",
+            "duration_seconds": 10
+        },
+        {
+            "id": "CP1-LECTURE-A-006",
+            "title": "Mot 3 : Abeille",
+            "prompt": "Animation 2D cartoon, style livre scolaire africain. Classe ensoleillée. Une abeille rigolote, la lettre A vivante, la maîtresse Une abeille rigolote vole joyeusement autour de la lettre A vivante, dans un décor de nature ensoleillée. La maîtresse la montre.",
+            "voiceover": "« A comme Abeille ! Aaa-beille. Toujours aaa au début ! »",
+            "duration_seconds": 10
+        },
+        {
+            "id": "CP1-LECTURE-A-007",
+            "title": "Le défi de la lettre A",
+            "prompt": "Animation 2D cartoon, style livre scolaire africain. Classe ensoleillée. La lettre A vivante, l'enfant participant, trois petites images flottantes (un ananas, un ballon, un avion), point d'interrogation lumineux La lettre A vivante se penche vers l'écran et pose une question à l'enfant. Trois petites images flottent : un ananas, un ballon, un avion. Point d'interrogation lumineux.",
+            "voiceover": "« À toi maintenant ! Écoute bien… dans quels mots entends-tu ma chanson, aaa ? »",
+            "duration_seconds": 10
+        },
+        {
+            "id": "CP1-LECTURE-A-008",
+            "title": "Révision",
+            "prompt": "Animation 2D cartoon, style livre scolaire africain. Classe ensoleillée. La lettre A vivante, les trois images (ananas 🍍, avion ✈️, abeille 🐝), la maîtresse en pagne wax, les élèves (Kofi et Adjoua) Sur le tableau, les trois images reviennent : ananas 🍍, avion ✈️, abeille 🐝, avec la lettre A à côté de chacune. La maîtresse en pagne wax relit doucement. Les élèves répètent.",
+            "voiceover": "« On révise : Ananas… Avion… Abeille ! Tous commencent par aaa ! »",
+            "duration_seconds": 10
+        },
+        {
+            "id": "CP1-LECTURE-A-009",
+            "title": "Félicitations",
+            "prompt": "Animation 2D cartoon, style livre scolaire africain. Classe ensoleillée (pluie d'étoiles dorées). La lettre A vivante, Kofi et Adjoua, la maîtresse, un badge médaille « A » Pluie d'étoiles dorées, la lettre A vivante danse avec Kofi et Adjoua, un badge médaille « A » apparaît en brillant. La maîtresse applaudit. Ambiance magique et festive.",
+            "voiceover": "« Bravo les enfants ! Vous avez appris la lettre A ! Vous gagnez le badge A ! »",
+            "duration_seconds": 8
+        }
+    ]
+}
