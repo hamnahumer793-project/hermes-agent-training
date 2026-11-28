@@ -14,8 +14,21 @@ The workflow uses structured JSON data containing nine lesson scenes, with a tot
 - Google Drive API
 - Google OAuth 2.0
 - JSON
+  
+## 3. Python Environment
 
-## 3. Hermes Desktop
+1. Install Python 3.10 or newer.
+2. Open the Week 2 project folder in VS Code.
+3. Create a virtual environment:
+   `python -m venv .venv`
+4. Activate the virtual environment on Windows:
+   `.venv\Scripts\activate`
+5. Install the required dependencies:
+   `pip install -r requirements.txt`
+
+Use the project's existing virtual environment when running the workflow.
+
+## 4. Hermes Desktop
 
 1. Install Hermes Agent Desktop.
 2. Complete the login process using the authorized Nous Portal account.
@@ -23,7 +36,7 @@ The workflow uses structured JSON data containing nine lesson scenes, with a tot
 4. Check that the Hermes Gateway is running.
 5. Confirm that the Telegram platform adapter is connected.
 
-## 4. Telegram Integration
+## 5. Telegram Integration
 
 1. Configure the Telegram bot using its authorized bot token.
 2. Configure the Telegram proxy if required by the network.
@@ -33,7 +46,7 @@ The workflow uses structured JSON data containing nine lesson scenes, with a tot
 
 The Week 2 test confirmed the French Letter A scene count as 9 scenes and the total duration as 82 seconds.
 
-## 5. Google Drive Read-Only Access
+## 6. Google Drive Read-Only Access
 
 1. Enable the Google Drive API in Google Cloud.
 2. Configure the OAuth consent screen.
@@ -44,7 +57,7 @@ The Week 2 test confirmed the French Letter A scene count as 9 scenes and the to
 
 **Security note:** The integration is intended for read-only access. It must not upload, modify, share, or delete Drive files.
 
-## 6. JSON Files and Validation
+## 7. JSON Files and Validation
 
 The Week 2 project includes structured French Letter A scene data and JSON schema validation.
 
@@ -55,7 +68,7 @@ The final lesson contains:
 
 Run the relevant Python validation scripts from the project directory to check the JSON data and automated tests.
 
-## 7. Approval Workflow
+## 8. Approval Workflow
 
 The Telegram approval workflow supports:
 - Approval requests
@@ -65,7 +78,7 @@ The Telegram approval workflow supports:
 
 The workflow was tested using Telegram.
 
-## 8. Important Notes
+## 9. Important Notes
 
 - No real video, image, or audio generation was performed.
 - Google Flow credits were not used.
