@@ -78,7 +78,19 @@ The Telegram approval workflow supports:
 
 The workflow was tested using Telegram.
 
-## 9. Important Notes
+## 9. AI Model Connection
+
+1. Open Hermes Desktop.
+2. Check the configured AI model and provider.
+3. Verify that the authentication method is available.
+4. Run a simple prompt to test live inference.
+5. Confirm that Hermes returns a successful response.
+
+The Week 2 model connection and live inference test were completed successfully.
+
+Do not share authentication tokens or private credentials.
+
+## 10. Important Notes
 
 - No real video, image, or audio generation was performed.
 - Google Flow credits were not used.
