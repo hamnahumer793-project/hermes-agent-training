@@ -2,46 +2,44 @@
 
 ## 1. Overview
 
-Hermes Agent uses a selected AI model to understand user instructions, generate responses, and coordinate tool and skill execution.
+Hermes Agent uses an AI model to understand user instructions, generate responses, and coordinate tool and skill execution.
+
+For this project, Hermes Desktop is connected to the Nous Portal provider.
 
 ## 2. Model Connection
 
-Hermes Desktop was installed and authenticated through the Nous Portal.
+The following configuration was verified in the installed Hermes environment:
 
-The environment provides access to AI models through the configured provider and account. The exact active model should be confirmed in the Hermes Desktop model settings before recording its name.
+- **Selected model:** `upstage/solar-mini4:free`
+- **Provider:** Nous Portal (`nous`)
+- **Inference endpoint:** `https://inference-api.nousresearch.com/v1`
+- **Authentication method:** OAuth device-code authentication
+- **OAuth scope:** `inference:invoke`
+- **Configuration source:** Hermes `config.yaml`
 
 ## 3. How the Connection Works
 
 1. The user sends a message to Hermes.
-2. Hermes sends the request to its configured AI model.
-3. The model interprets the request and determines whether tools or skills are needed.
-4. Hermes executes the permitted actions.
+2. Hermes sends the request to its configured AI model through the selected provider.
+3. The model interprets the request and generates a response.
+4. Hermes can coordinate permitted tools and skills when required.
 5. The result is returned to the user.
 
 ## 4. Subscription and API Access
 
-A subscription and API access are not necessarily the same thing.
+A subscription and direct API access are not necessarily the same thing.
 
-A subscription may provide access through a supported login or provider service. Direct API access may require separate API credentials and billing.
+Hermes was authenticated through the Nous Portal using its OAuth device-code flow.
 
-A Claude Max subscription should not be assumed to include API credits for Hermes.
+A Claude Max subscription should not be assumed to include API credits for Hermes or other providers.
 
-## 5. Security Considerations
+The authentication method and access arrangements should be verified from the installed environment rather than assumed.
 
-- Keep API keys and authentication credentials private.
-- Do not upload `.env`, token files, or client secret files to GitHub.
-- Use only authorized model providers and accounts.
-- Review tool permissions before allowing actions.
+## 5. Live AI Model Verification
 
-## 6. Verification Required
+**Status: PASSED**
 
-Before final submission, confirm the following in Hermes Desktop:
+The following checks were performed:
 
-- The currently selected model name.
-- The configured model provider.
-- Whether access is through the Nous Portal subscription or a separate API key.
-- Whether any additional API billing is required.
-
-## 7. Conclusion
-
-Hermes provides the agent environment, while the configured AI model handles language understanding and response generation. The exact model and authentication method must be verified from the installed environment rather than assumed.
+- Selected model identified successfully.
+- Nous Portal
