@@ -5,6 +5,27 @@
 This project demonstrates Hermes Agent integration with Telegram and Google Drive for a French Letter A educational lesson.
 
 The workflow uses structured JSON data containing nine lesson scenes, with a total duration of 82 seconds.
+## JSON Validation and Testing
+
+After setting up the project, open the Week 2 project folder in VS Code and run the following commands in the terminal.
+
+**. Validate the JSON scenes:**
+
+```bash
+python validate_all_scenes.py
+```
+
+This checks whether the lesson JSON file follows the required structure and contains exactly nine scenes.
+
+**. Run the automated tests:**
+
+```bash
+python -m unittest test_all_scenes.py
+```
+
+This runs the automated tests to check that valid lesson data is accepted and missing required information is rejected.
+
+Both commands help verify that the JSON extraction and validation workflow is working correctly.
 
 ## 2. Tools and Technologies
 
