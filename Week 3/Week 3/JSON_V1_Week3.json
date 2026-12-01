@@ -1,0 +1,143 @@
+{
+    "schema_version": "1.0",
+    "project": {
+        "id": "NAN_EDUCATION",
+        "grade": "CP1",
+        "subject": "French",
+        "lesson_id": "CP1_FR_001",
+        "title": "Apprendre la lettre A",
+        "language": "fr-FR",
+        "audience_age": "4-6",
+        "educational_objective": "Reconnaître et prononcer la lettre A"
+    },
+    "generation_settings": {
+        "provider": "Google Flow",
+        "video_model": "Veo 3.1 Lite",
+        "aspect_ratio": "16:9",
+        "default_duration_seconds": 8,
+        "output_count": 1,
+        "target_resolution": "1080p",
+        "visual_style": "3D educational cartoon"
+    },
+    "characters": [
+        {
+            "id": "CHAR_001",
+            "name": "Amina",
+            "flow_entity_id": null,
+            "flow_entity_name": "Amina",
+            "age": 7,
+            "appearance": {
+                "description": "Young African girl",
+                "hair": "Braids with colorful beads",
+                "clothing": "Yellow dress"
+            },
+            "reference_image": null,
+            "voices": {
+                "fr-FR": {
+                    "name": "amina fr",
+                    "base_voice": "Achernar",
+                    "flow_voice_id": null,
+                    "style": "Young, cheerful, clear and educational"
+                },
+                "en-US": {
+                    "name": "Amina_EN",
+                    "flow_voice_id": null,
+                    "status": "not_created"
+                }
+            },
+            "reuse_registered_entity": true
+        }
+    ],
+    "locations": [
+        {
+            "id": "LOC_001",
+            "name": "Classroom",
+            "description": "Bright Ivorian classroom with green chalkboard and wooden furniture",
+            "reference_image": null,
+            "maintain_consistency": true
+        }
+    ],
+    "scenes": [
+        {
+            "id": "SCENE_001",
+            "title": "Introduction",
+            "location_id": "LOC_001",
+            "clips": [
+                {
+                    "id": "CLIP_001",
+                    "order": 1,
+                    "duration_seconds": 8,
+                    "character_ids": [
+                        "CHAR_001"
+                    ],
+                    "action": "Amina points to the uppercase letter A on the chalkboard",
+                    "dialogue": {
+                        "character_id": "CHAR_001",
+                        "language": "fr-FR",
+                        "text": "Bonjour les amis ! Aujourd'hui, nous allons apprendre la lettre A."
+                    },
+                    "camera": {
+                        "shot": "medium shot",
+                        "movement": "slow zoom in"
+                    },
+                    "on_screen_text": "A",
+                    "audio": {
+                        "lip_sync": true,
+                        "subtitles": false,
+                        "additional_dialogue": false
+                    }
+                }
+            ]
+        },
+        {
+            "id": "SCENE_002",
+            "title": "A comme avion",
+            "location_id": "LOC_001",
+            "clips": [
+                {
+                    "id": "CLIP_002",
+                    "order": 2,
+                    "duration_seconds": 8,
+                    "character_ids": [
+                        "CHAR_001"
+                    ],
+                    "action": "Amina points to an airplane illustration and the uppercase letter A",
+                    "dialogue": {
+                        "character_id": "CHAR_001",
+                        "language": "fr-FR",
+                        "text": "Regardez l'avion. Avion commence par A."
+                    },
+                    "on_screen_text": "A",
+                    "audio": {
+                        "lip_sync": true,
+                        "subtitles": false,
+                        "additional_dialogue": false
+                    }
+                }
+            ]
+        }
+    ],
+    "quality_control": {
+        "check_character_consistency": true,
+        "check_clothing_consistency": true,
+        "check_voice_consistency": true,
+        "check_location_consistency": true,
+        "check_dialogue_accuracy": true,
+        "check_language_accuracy": true,
+        "check_lip_sync": true,
+        "check_educational_accuracy": true,
+        "check_on_screen_text": true,
+        "check_video_duration": true,
+        "check_visual_artifacts": true,
+        "max_attempts_per_clip": 3,
+        "regenerate_failed_clips_only": true,
+        "require_human_review_on_failure": true
+    },
+    "post_production": {
+        "assemble_validated_clips": true,
+        "assembly_tool": "FFmpeg",
+        "export_format": "mp4",
+        "keep_individual_clips": true,
+        "storage_provider": "Google Drive"
+    }
+}
