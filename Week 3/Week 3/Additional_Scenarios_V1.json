@@ -1,0 +1,139 @@
+
+{
+  "schema_version": "1.0",
+  "project": {
+    "id": "NAN_EDUCATION",
+    "grade": "CP1",
+    "subject": "French",
+    "lesson_id": "CP1_FR_ADDITIONAL_001",
+    "title": "Counting and Shapes",
+    "language": "fr-FR",
+    "audience_age": "4-6",
+    "educational_objective": "Recognize and pronounce numbers from 1 to 5 and identify basic geometric shapes in French"
+  },
+  "generation_settings": {
+    "provider": "Google Flow",
+    "video_model": "Veo 3.1 Lite",
+    "aspect_ratio": "16:9",
+    "default_duration_seconds": 8,
+    "output_count": 1,
+    "target_resolution": "1080p",
+    "visual_style": "3D educational cartoon"
+  },
+  "characters": [
+    {
+      "id": "TEACHER_001",
+      "name": "Teacher - appearance to be confirmed",
+      "flow_entity_id": null,
+      "flow_entity_name": null,
+      "age": null,
+      "appearance": {
+        "description": "Friendly female teacher. Detailed visual appearance requires confirmation.",
+        "hair": null,
+        "clothing": null
+      },
+      "reference_image": null,
+      "voices": {
+        "fr-FR": {
+          "name": null,
+          "base_voice": null,
+          "flow_voice_id": null,
+          "style": "Clear, cheerful and educational"
+        }
+      },
+      "reuse_registered_entity": false
+    }
+  ],
+  "locations": [
+    {
+      "id": "LOC_002",
+      "name": "Kindergarten Classroom",
+      "description": "Bright, colourful kindergarten classroom with a teaching board and child-friendly decorations",
+      "reference_image": null,
+      "maintain_consistency": true
+    }
+  ],
+  "scenes": [
+    {
+      "id": "SCENE_003",
+      "title": "Apprendre à compter de 1 à 5",
+      "location_id": "LOC_002",
+      "clips": [
+        {
+          "id": "CLIP_003",
+          "order": 1,
+          "duration_seconds": 8,
+          "character_ids": ["TEACHER_001"],
+          "action": "The teacher stands beside the board. Five colourful objects appear one by one. Each object is accompanied by its corresponding number from 1 to 5. The teacher points towards the objects and encourages children to count.",
+          "dialogue": {
+            "character_id": "TEACHER_001",
+            "language": "fr-FR",
+            "text": "Bonjour les enfants ! Comptons ensemble : un, deux, trois, quatre, cinq !"
+          },
+          "camera": {
+            "shot": "medium shot",
+            "movement": "static"
+          },
+          "on_screen_text": "1 - 2 - 3 - 4 - 5",
+          "audio": {
+            "lip_sync": true,
+            "subtitles": false,
+            "additional_dialogue": false
+          }
+        }
+      ]
+    },
+    {
+      "id": "SCENE_004",
+      "title": "Découvrir les formes géométriques",
+      "location_id": "LOC_002",
+      "clips": [
+        {
+          "id": "CLIP_004",
+          "order": 2,
+          "duration_seconds": 8,
+          "character_ids": ["TEACHER_001"],
+          "action": "Three colourful geometric shapes appear clearly on the teaching board, one at a time. The teacher points to each shape while introducing its French name.",
+          "dialogue": {
+            "character_id": "TEACHER_001",
+            "language": "fr-FR",
+            "text": "Découvrons les formes ! Voici un cercle, un triangle et un carré !"
+          },
+          "camera": {
+            "shot": "medium shot",
+            "movement": "static"
+          },
+          "on_screen_text": "CERCLE - TRIANGLE - CARRÉ",
+          "audio": {
+            "lip_sync": true,
+            "subtitles": false,
+            "additional_dialogue": false
+          }
+        }
+      ]
+    }
+  ],
+  "quality_control": {
+    "check_character_consistency": true,
+    "check_clothing_consistency": true,
+    "check_voice_consistency": true,
+    "check_location_consistency": true,
+    "check_dialogue_accuracy": true,
+    "check_language_accuracy": true,
+    "check_lip_sync": true,
+    "check_educational_accuracy": true,
+    "check_on_screen_text": true,
+    "check_video_duration": true,
+    "check_visual_artifacts": true,
+    "max_attempts_per_clip": 3,
+    "regenerate_failed_clips_only": true,
+    "require_human_review_on_failure": true
+  },
+  "post_production": {
+    "assemble_validated_clips": true,
+    "assembly_tool": "FFmpeg",
+    "export_format": "mp4",
+    "keep_individual_clips": true,
+    "storage_provider": "Google Drive"
+  }
+}
