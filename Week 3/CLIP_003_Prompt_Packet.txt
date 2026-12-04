@@ -1,0 +1,83 @@
+==============================================================================
+GOOGLE FLOW PROMPT PACKET — CLIP_003 — Apprendre la lettre A
+==============================================================================
+Project          : NAN_EDUCATION / CP1_FR_001 (CP1, French)
+Scene / clip     : SCENE_003 / CLIP_003
+Provider         : Google Flow
+Video model      : Veo 3.1 Lite
+Aspect ratio     : 16:9
+Target length    : 8 s
+Target resolution: 1080p
+Visual style     : 3D educational cartoon
+
+------------------------------------------------------------------------------
+SCENE
+------------------------------------------------------------------------------
+Setting  : Bright Ivorian classroom with green chalkboard and wooden furniture
+
+------------------------------------------------------------------------------
+CHARACTER
+------------------------------------------------------------------------------
+Character: Amina (age 7)
+  Appearance : Young African girl
+  Hair       : Braids with colorful beads
+  Clothing   : Yellow dress
+  Continuity : maintain the same character appearance, hairstyle, clothing and facial features throughout the clip.
+
+------------------------------------------------------------------------------
+VISUAL ACTION
+------------------------------------------------------------------------------
+Teacher stands beside the board. Five colourful objects appear one by one, each labelled with its number and French word as the teacher encourages the children to count along.
+
+------------------------------------------------------------------------------
+DIALOGUE (spoken, on-screen lip-sync)
+------------------------------------------------------------------------------
+Language: fr-FR
+"Bonjour les enfants ! Comptons ensemble : un, deux, trois, quatre, cinq !"
+
+------------------------------------------------------------------------------
+CAMERA
+------------------------------------------------------------------------------
+Shot: medium shot
+Movement: slow zoom in
+
+------------------------------------------------------------------------------
+ON-SCREEN TEXT
+------------------------------------------------------------------------------
+1 – 2 – 3 – 4 – 5
+
+------------------------------------------------------------------------------
+AUDIO
+------------------------------------------------------------------------------
+Language        : fr-FR
+Lip-sync        : true
+Subtitles       : false
+Additional dialogue: false
+
+------------------------------------------------------------------------------
+NEGATIVE / SCOPE CONSTRAINTS
+------------------------------------------------------------------------------
+- Keep the same classroom, character design and visual style as the approved reference.
+- Do not add characters, settings or objects that are not described above.
+- Keep French and English dialogue strictly separate; this clip is French only.
+- Do not introduce spelling errors in on-screen text.
+
+==============================================================================
+END OF PROMPT PACKET
+==============================================================================
+
+------------------------------------------------------------------------------
+WARNINGS — UNRESOLVED IDENTIFIERS (must be resolved before generation)
+------------------------------------------------------------------------------
+- UNRESOLVED FLOW ID: flow_entity_id is null for character CHAR_001 (Amina). The prompt is assembled, but generation cannot be performed until a real Flow entity/voice ID is supplied. No placeholder ID has been invented.
+- UNRESOLVED FLOW ID: flow_voice_id is null for voice amina fr (fr-FR). The prompt is assembled, but generation cannot be performed until a real Flow entity/voice ID is supplied. No placeholder ID has been invented.
+- UNRESOLVED FLOW ID: flow_voice_id is null for voice Amina_EN (en-US). The prompt is assembled, but generation cannot be performed until a real Flow entity/voice ID is supplied. No placeholder ID has been invented.
+
+==============================================================================
+SUBMISSION GATE: CLOSED
+==============================================================================
+No Google Flow / video-generation integration exists in this environment.
+This script made no network call, submitted nothing, generated nothing,
+and spent no credits. To actually generate, a Flow integration with
+resolved entity/voice IDs and explicit human approval must be added first.
+==============================================================================

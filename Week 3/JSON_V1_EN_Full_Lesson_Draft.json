@@ -1,0 +1,603 @@
+{
+  "schema_version": "1.0",
+  "lesson_metadata": {
+    "source_file": "Source_Adaptation_EN_Extracted.txt",
+    "source_title": "LESSON CP1-FR-LECT-001 -- LETTER A",
+    "status": "DRAFT -- pedagogical adaptation for review",
+    "schema_extensions": {
+      "quizzes": {
+        "added": true,
+        "reason": "Extracted English source contains 4 picture/word-based multiple-choice quizzes",
+        "fields_added": [
+          "id",
+          "prompt",
+          "choices",
+          "correct_answer",
+          "duration_seconds"
+        ]
+      },
+      "games": {
+        "added": true,
+        "reason": "Extracted English source contains 5 interactive review games",
+        "fields_added": [
+          "id",
+          "type",
+          "prompt",
+          "duration_seconds",
+          "mini_games"
+        ]
+      },
+      "character_roles": {
+        "added": true,
+        "reason": "English adaptation uses teacher, Kofi, Adjoua, and animated letter A",
+        "roles": [
+          "teacher",
+          "student",
+          "animated_object"
+        ]
+      }
+    },
+    "pedagogical_notes": {
+      "letter_name_vs_sound": "English letter name /e/ must be taught separately from the short vowel sound /ae/ in apple and ant.",
+      "adaptation_note": "This is an adaptation, not a literal translation. Source: Ivorian CP1 curriculum, French lesson \"Lecture de la lettre A\"."
+    }
+  },
+  "project": {
+    "id": "NAN_EDUCATION",
+    "grade": "CP1",
+    "subject": "English",
+    "lesson_id": "CP1_EN_001",
+    "title": "The Letter A",
+    "language": "en-US",
+    "audience_age": "4-6",
+    "educational_objective": "Recognize uppercase A and lowercase a, associate letter A with simple English vocabulary, listen and repeat, and distinguish English letter names from short vowel sounds."
+  },
+  "generation_settings": {
+    "provider": "Google Flow",
+    "video_model": "Veo 3.1 Lite",
+    "aspect_ratio": "16:9",
+    "default_duration_seconds": 8,
+    "output_count": 1,
+    "target_resolution": "1080p",
+    "visual_style": "3D educational cartoon"
+  },
+  "characters": [
+    {
+      "id": "CHAR_EN_001",
+      "name": "Teacher",
+      "flow_entity_id": null,
+      "flow_entity_name": "Teacher",
+      "age": null,
+      "appearance": {
+        "description": "Teacher in Ivorian classroom",
+        "hair": null,
+        "clothing": "Professional teaching attire (not specified in source)"
+      },
+      "reference_image": null,
+      "roles": [
+        "teacher"
+      ],
+      "voices": {
+        "en-US": {
+          "name": "Teacher EN",
+          "base_voice": null,
+          "flow_voice_id": null,
+          "style": "Clear, educational, friendly"
+        }
+      },
+      "reuse_registered_entity": false,
+      "notes": "Character identity and appearance must be confirmed before using a registered Flow character. Voice assignment unresolved."
+    },
+    {
+      "id": "CHAR_EN_002",
+      "name": "Kofi",
+      "flow_entity_id": null,
+      "flow_entity_name": "Kofi",
+      "age": null,
+      "appearance": {
+        "description": "Student child",
+        "hair": null,
+        "clothing": null
+      },
+      "reference_image": null,
+      "roles": [
+        "student"
+      ],
+      "voices": {
+        "en-US": {
+          "name": "Kofi EN",
+          "base_voice": null,
+          "flow_voice_id": null,
+          "style": null
+        }
+      },
+      "reuse_registered_entity": false,
+      "notes": "Character identity and appearance must be confirmed before using a registered Flow character. Voice assignment unresolved."
+    },
+    {
+      "id": "CHAR_EN_003",
+      "name": "Adjoua",
+      "flow_entity_id": null,
+      "flow_entity_name": "Adjoua",
+      "age": null,
+      "appearance": {
+        "description": "Student child",
+        "hair": null,
+        "clothing": null
+      },
+      "reference_image": null,
+      "roles": [
+        "student"
+      ],
+      "voices": {
+        "en-US": {
+          "name": "Adjoua EN",
+          "base_voice": null,
+          "flow_voice_id": null,
+          "style": null
+        }
+      },
+      "reuse_registered_entity": false,
+      "notes": "Character identity and appearance must be confirmed before using a registered Flow character. Voice assignment unresolved."
+    },
+    {
+      "id": "CHAR_EN_004",
+      "name": "Animated Letter A",
+      "flow_entity_id": null,
+      "flow_entity_name": "Animated Letter A",
+      "age": null,
+      "appearance": {
+        "description": "Animated letter A with eyes and smile",
+        "hair": null,
+        "clothing": null
+      },
+      "reference_image": null,
+      "roles": [
+        "animated_object"
+      ],
+      "voices": {
+        "en-US": {
+          "name": "Animated Letter A EN",
+          "base_voice": null,
+          "flow_voice_id": null,
+          "style": "Friendly, cheerful, animated"
+        }
+      },
+      "reuse_registered_entity": false,
+      "notes": "Animated letter character. Voice actor not yet assigned. Must preserve distinction between English letter name /e/ and short vowel sound /ae/."
+    }
+  ],
+  "locations": [
+    {
+      "id": "LOC_001",
+      "name": "African Classroom",
+      "description": "Bright Ivorian classroom with green chalkboard and wooden furniture",
+      "reference_image": null,
+      "maintain_consistency": true
+    }
+  ],
+  "scenes": [
+    {
+      "id": "SCENE_001",
+      "title": "Welcome",
+      "location_id": "LOC_001",
+      "clips": [
+        {
+          "id": "CLIP_001",
+          "order": 1,
+          "duration_seconds": 8,
+          "character_ids": [
+            "CHAR_EN_001",
+            "CHAR_EN_002",
+            "CHAR_EN_003"
+          ],
+          "action": "African classroom, teacher and children Kofi and Adjoua. Teacher and children in classroom.",
+          "dialogue": {
+            "character_id": "CHAR_EN_001",
+            "language": "en-US",
+            "text": "Hello! Today we learn the letter A!"
+          },
+          "camera": {
+            "shot": null,
+            "movement": null
+          },
+          "on_screen_text": "A",
+          "audio": {
+            "lip_sync": true,
+            "subtitles": false,
+            "additional_dialogue": false
+          }
+        }
+      ]
+    },
+    {
+      "id": "SCENE_002",
+      "title": "Living letter",
+      "location_id": "LOC_001",
+      "clips": [
+        {
+          "id": "CLIP_002",
+          "order": 2,
+          "duration_seconds": 8,
+          "character_ids": [
+            "CHAR_EN_004"
+          ],
+          "action": "Smiling animated A appears.",
+          "dialogue": {
+            "character_id": "CHAR_EN_004",
+            "language": "en-US",
+            "text": "Hello! I am the letter A!"
+          },
+          "camera": {
+            "shot": null,
+            "movement": null
+          },
+          "on_screen_text": "A",
+          "audio": {
+            "lip_sync": true,
+            "subtitles": false,
+            "additional_dialogue": false
+          }
+        }
+      ]
+    },
+    {
+      "id": "SCENE_003",
+      "title": "Letter name and sound",
+      "location_id": "LOC_001",
+      "clips": [
+        {
+          "id": "CLIP_003",
+          "order": 3,
+          "duration_seconds": 8,
+          "character_ids": [
+            "CHAR_EN_001",
+            "CHAR_EN_004"
+          ],
+          "action": "Teacher shows A and a. Animated letter A appears with uppercase and lowercase.",
+          "dialogue": {
+            "character_id": "CHAR_EN_001",
+            "language": "en-US",
+            "text": "This is the letter A. Say A!"
+          },
+          "camera": {
+            "shot": null,
+            "movement": null
+          },
+          "on_screen_text": "A / a",
+          "audio": {
+            "lip_sync": true,
+            "subtitles": false,
+            "additional_dialogue": false
+          }
+        }
+      ]
+    },
+    {
+      "id": "SCENE_004",
+      "title": "Apple",
+      "location_id": "LOC_001",
+      "clips": [
+        {
+          "id": "CLIP_004",
+          "order": 4,
+          "duration_seconds": 10,
+          "character_ids": [
+            "CHAR_EN_004"
+          ],
+          "action": "Show an apple and capital A. Animated letter A next to the apple.",
+          "dialogue": {
+            "character_id": "CHAR_EN_004",
+            "language": "en-US",
+            "text": "A is for apple. Apple!"
+          },
+          "camera": {
+            "shot": null,
+            "movement": null
+          },
+          "on_screen_text": "A a",
+          "audio": {
+            "lip_sync": true,
+            "subtitles": false,
+            "additional_dialogue": false
+          }
+        }
+      ]
+    },
+    {
+      "id": "SCENE_005",
+      "title": "Ant",
+      "location_id": "LOC_001",
+      "clips": [
+        {
+          "id": "CLIP_005",
+          "order": 5,
+          "duration_seconds": 10,
+          "character_ids": [
+            "CHAR_EN_004"
+          ],
+          "action": "Friendly ant walks near A. Animated letter A next to the ant.",
+          "dialogue": {
+            "character_id": "CHAR_EN_004",
+            "language": "en-US",
+            "text": "A is for ant. Ant!"
+          },
+          "camera": {
+            "shot": null,
+            "movement": null
+          },
+          "on_screen_text": "A a",
+          "audio": {
+            "lip_sync": true,
+            "subtitles": false,
+            "additional_dialogue": false
+          }
+        }
+      ]
+    },
+    {
+      "id": "SCENE_006",
+      "title": "Airplane",
+      "location_id": "LOC_001",
+      "clips": [
+        {
+          "id": "CLIP_006",
+          "order": 6,
+          "duration_seconds": 10,
+          "character_ids": [
+            "CHAR_EN_004"
+          ],
+          "action": "Cartoon airplane flies. Animated letter A next to the airplane.",
+          "dialogue": {
+            "character_id": "CHAR_EN_004",
+            "language": "en-US",
+            "text": "A is for airplane. Airplane!"
+          },
+          "camera": {
+            "shot": null,
+            "movement": null
+          },
+          "on_screen_text": "A a",
+          "audio": {
+            "lip_sync": true,
+            "subtitles": false,
+            "additional_dialogue": false
+          }
+        }
+      ]
+    },
+    {
+      "id": "SCENE_007",
+      "title": "Interactive challenge",
+      "location_id": "LOC_001",
+      "clips": [
+        {
+          "id": "CLIP_007",
+          "order": 7,
+          "duration_seconds": 10,
+          "character_ids": [
+            "CHAR_EN_001",
+            "CHAR_EN_004"
+          ],
+          "action": "Apple, ball, ant pictures appear. Animated letter A next to the pictures.",
+          "dialogue": {
+            "character_id": "CHAR_EN_001",
+            "language": "en-US",
+            "text": "Which words start with the letter A?"
+          },
+          "camera": {
+            "shot": null,
+            "movement": null
+          },
+          "on_screen_text": "A a",
+          "audio": {
+            "lip_sync": true,
+            "subtitles": false,
+            "additional_dialogue": false
+          }
+        }
+      ]
+    },
+    {
+      "id": "SCENE_008",
+      "title": "Review",
+      "location_id": "LOC_001",
+      "clips": [
+        {
+          "id": "CLIP_008",
+          "order": 8,
+          "duration_seconds": 10,
+          "character_ids": [
+            "CHAR_EN_004"
+          ],
+          "action": "Show apple, ant, airplane with A. Animated letter A next to the pictures.",
+          "dialogue": {
+            "character_id": "CHAR_EN_004",
+            "language": "en-US",
+            "text": "A is for apple, ant and airplane!"
+          },
+          "camera": {
+            "shot": null,
+            "movement": null
+          },
+          "on_screen_text": "A a",
+          "audio": {
+            "lip_sync": true,
+            "subtitles": false,
+            "additional_dialogue": false
+          }
+        }
+      ]
+    },
+    {
+      "id": "SCENE_009",
+      "title": "Congratulations",
+      "location_id": "LOC_001",
+      "clips": [
+        {
+          "id": "CLIP_009",
+          "order": 9,
+          "duration_seconds": 8,
+          "character_ids": [
+            "CHAR_EN_004"
+          ],
+          "action": "Children cheer, A badge appears. Animated letter A next to the children.",
+          "dialogue": {
+            "character_id": "CHAR_EN_004",
+            "language": "en-US",
+            "text": "Great job! You learned the letter A!"
+          },
+          "camera": {
+            "shot": null,
+            "movement": null
+          },
+          "on_screen_text": "A",
+          "audio": {
+            "lip_sync": true,
+            "subtitles": false,
+            "additional_dialogue": false
+          }
+        }
+      ]
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "QUIZ_001",
+      "type": "multiple_choice",
+      "prompt": "Tap the letter A.",
+      "choices": [
+        "A",
+        "O",
+        "B"
+      ],
+      "correct_answer": "A",
+      "duration_seconds": 6,
+      "language": "en-US"
+    },
+    {
+      "id": "QUIZ_002",
+      "type": "multiple_choice",
+      "prompt": "Which picture shows an apple?",
+      "choices": [
+        "apple",
+        "ball"
+      ],
+      "correct_answer": "apple",
+      "duration_seconds": 6,
+      "language": "en-US"
+    },
+    {
+      "id": "QUIZ_003",
+      "type": "multiple_choice",
+      "prompt": "Which word starts with the letter A?",
+      "choices": [
+        "ant",
+        "dog"
+      ],
+      "correct_answer": "ant",
+      "duration_seconds": 7,
+      "language": "en-US"
+    },
+    {
+      "id": "QUIZ_004",
+      "type": "multiple_choice",
+      "prompt": "Which picture shows an airplane?",
+      "choices": [
+        "airplane",
+        "cat"
+      ],
+      "correct_answer": "airplane",
+      "duration_seconds": 7,
+      "language": "en-US"
+    }
+  ],
+  "games": [
+    {
+      "id": "GAME_001",
+      "type": "listen_repeat",
+      "prompt": "Listen and repeat: apple, ant, airplane.",
+      "duration_seconds": 7,
+      "mini_games": 3,
+      "instructions": "Listen and repeat after the audio.",
+      "language": "en-US"
+    },
+    {
+      "id": "GAME_002",
+      "type": "word_selection",
+      "prompt": "Find the A words: select apple and ant among mixed images.",
+      "duration_seconds": 8,
+      "mini_games": 2,
+      "instructions": "Select the words that begin with A.",
+      "language": "en-US"
+    },
+    {
+      "id": "GAME_003",
+      "type": "animal_hunt",
+      "prompt": "Animal hunt: select ant among other animals.",
+      "duration_seconds": 8,
+      "mini_games": 1,
+      "instructions": "Find the animal that starts with A.",
+      "language": "en-US"
+    },
+    {
+      "id": "GAME_004",
+      "type": "trace_letter",
+      "prompt": "Trace uppercase A and lowercase a on dotted lines.",
+      "duration_seconds": 8,
+      "mini_games": 2,
+      "instructions": "Trace the uppercase A and lowercase a.",
+      "language": "en-US"
+    },
+    {
+      "id": "GAME_005",
+      "type": "catch_letter",
+      "prompt": "Catch the A: tap floating A and a among other letters.",
+      "duration_seconds": 7,
+      "mini_games": 2,
+      "instructions": "Tap the letters that are A.",
+      "language": "en-US"
+    }
+  ],
+  "quality_control": {
+    "check_character_consistency": true,
+    "check_clothing_consistency": true,
+    "check_voice_consistency": true,
+    "check_location_consistency": true,
+    "check_dialogue_accuracy": true,
+    "check_language_accuracy": true,
+    "check_lip_sync": true,
+    "check_educational_accuracy": true,
+    "check_on_screen_text": true,
+    "check_video_duration": true,
+    "check_visual_artifacts": true,
+    "max_attempts_per_clip": 3,
+    "regenerate_failed_clips_only": true,
+    "require_human_review_on_failure": true
+  },
+  "post_production": {
+    "assemble_validated_clips": true,
+    "assembly_tool": "FFmpeg",
+    "export_format": "mp4",
+    "keep_individual_clips": true,
+    "storage_provider": "Google Drive"
+  },
+  "notes": {
+    "unresolved_ids": [
+      "CHAR_EN_001: Character identity and appearance must be confirmed before using a registered Flow character. Voice assignment unresolved.",
+      "CHAR_EN_002: Character identity and appearance must be confirmed before using a registered Flow character. Voice assignment unresolved.",
+      "CHAR_EN_003: Character identity and appearance must be confirmed before using a registered Flow character. Voice assignment unresolved.",
+      "CHAR_EN_004: Voice actor not yet assigned. English letter name /e/ and short vowel sound /ae/ distinction must be preserved in generation settings."
+    ],
+    "pedagogical_notes": {
+      "letter_name_vs_sound": "English letter name (/e/) must be taught separately from the short vowel sound (/ae/) in apple and ant.",
+      "distinction_requirement": "The generated content must preserve the distinction between English letter name and short vowel sound."
+    },
+    "human_review_required": [
+      "Confirm character identity and appearance for CHAR_EN_001, CHAR_EN_002, CHAR_EN_003, CHAR_EN_004.",
+      "Confirm voice actor assignment for CHAR_EN_004 (Animated Letter A).",
+      "Confirm whether SCENE_007 and SCENE_009 use CHAR_EN_001 (teacher) or CHAR_EN_004 (animated letter) as the speaking character.",
+      "Confirm the exact phonetic notation for English letter name (/e/) and short vowel sound (/ae/)."
+    ]
+  }
+}

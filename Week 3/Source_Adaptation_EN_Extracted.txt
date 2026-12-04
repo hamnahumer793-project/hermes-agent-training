@@ -1,0 +1,42 @@
+LESSON CP1-FR-LECT-001 -- LETTER A
+Status: DRAFT -- pedagogical adaptation for review
+Source: Ivorian CP1 curriculum, French lesson "Lecture de la lettre A".
+Objective: Recognize uppercase A and lowercase a, associate letter A with simple English
+vocabulary, listen and repeat, and distinguish written letters. English letter names and word
+sounds must not be treated as identical.
+
+VIDEO SCENES (proposed adaptation)
+1. Welcome (8 s): African classroom, teacher and children Kofi and Adjoua. Voice: "Hello!
+Today we learn the letter A!"
+2. Living letter (8 s): Smiling animated A appears. Voice: "Hello! I am the letter A!"
+3. Letter name and sound (8 s): Teacher shows A and a. Voice: "This is the letter A. Say A!"
+Note: teach English letter name /e/ separately from the short vowel sound /�/ in apple and
+ant.
+4. Apple (10 s): Show an apple and capital A. Voice: "A is for apple. Apple!"
+5. Ant (10 s): Friendly ant walks near A. Voice: "A is for ant. Ant!"
+6. Airplane (10 s): Cartoon airplane flies. Voice: "A is for airplane. Airplane!" Note: airplane
+begins with letter A but a different vowel sound from apple.
+7. Interactive challenge (10 s): Apple, ball, ant pictures. Voice: "Which words start with the
+letter A?"
+8. Review (10 s): Show apple, ant, airplane with A. Voice: "A is for apple, ant and airplane!"
+9. Congratulations (8 s): Children cheer, A badge appears. Voice: "Great job! You learned
+the letter A!"
+
+QUIZZES (proposed)
+1. "Tap the letter A." Choices: A, O, B. Answer: A.
+2. "Which picture shows an apple?" Choices: apple, ball. Answer: apple.
+3. "Which word starts with the letter A?" Choices: ant, dog. Answer: ant.
+4. "Which picture shows an airplane?" Choices: airplane, cat. Answer: airplane.
+
+GAMES (proposed)
+1. Listen and repeat: apple, ant, airplane. Voice playback and optional microphone; provide a
+manual completion fallback.
+2. Find the A words: select apple and ant among mixed images.
+3. Animal hunt: select ant among other animals.
+4. Trace uppercase A and lowercase a on dotted lines.
+5. Catch the A: tap floating A and a among other letters.
+
+PEDAGOGICAL QA BEFORE VIDEO GENERATION
+Check spoken English, letter names versus sounds, age appropriateness, scene duration,
+images and correct answers. This is an adaptation, not a literal translation.
+

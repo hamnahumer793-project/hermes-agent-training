@@ -1,0 +1,609 @@
+{
+  "schema_version": "1.0",
+  "lesson_metadata": {
+    "source_file": "Source_Scenario_FR_Extracted.txt",
+    "source_title": "Leçon 1 : Lecture de la lettre A",
+    "note": "SCHEMA EXTENSIONS: This draft adds 'quizzes' and 'games' arrays because the extracted French source contains 4 audio-based multiple-choice quizzes and 5 interactive games that are not supported by the original JSON V1 schema. These extensions are documented here for review before any schema change is committed to the original V1."
+  },
+  "project": {
+    "id": "NAN_EDUCATION",
+    "grade": "CP1",
+    "subject": "French",
+    "lesson_id": "CP1_FR_001",
+    "title": "Apprendre la lettre A",
+    "language": "fr-FR",
+    "audience_age": "4-6",
+    "educational_objective": "Reconnaître et prononcer la lettre A"
+  },
+  "generation_settings": {
+    "provider": "Google Flow",
+    "video_model": "Veo 3.1 Lite",
+    "aspect_ratio": "16:9",
+    "default_duration_seconds": 8,
+    "output_count": 1,
+    "target_resolution": "1080p",
+    "visual_style": "3D educational cartoon"
+  },
+  "characters": [
+    {
+      "id": "CHAR_001",
+      "name": "La maîtresse",
+      "flow_entity_id": null,
+      "flow_entity_name": "La maîtresse",
+      "age": null,
+      "appearance": {
+        "description": "Teacher wearing wax fabric (pagne)",
+        "hair": null,
+        "clothing": "Wax fabric (pagne)"
+      },
+      "reference_image": null,
+      "roles": [
+        "teacher"
+      ],
+      "voices": {
+        "fr-FR": {
+          "name": "maîtresse fr",
+          "base_voice": null,
+          "flow_voice_id": null,
+          "style": "Educational, clear, cheerful"
+        }
+      },
+      "reuse_registered_entity": false,
+      "notes": "Character identity and appearance must be confirmed before using a registered Flow character."
+    },
+    {
+      "id": "CHAR_002",
+      "name": "Kofi",
+      "flow_entity_id": null,
+      "flow_entity_name": "Kofi",
+      "age": null,
+      "appearance": {
+        "description": "Student child",
+        "hair": null,
+        "clothing": null
+      },
+      "reference_image": null,
+      "roles": [
+        "student"
+      ],
+      "voices": {
+        "fr-FR": {
+          "name": "Kofi fr",
+          "base_voice": null,
+          "flow_voice_id": null,
+          "style": null
+        }
+      },
+      "reuse_registered_entity": false,
+      "notes": "Character identity and appearance must be confirmed before using a registered Flow character."
+    },
+    {
+      "id": "CHAR_003",
+      "name": "Adjoua",
+      "flow_entity_id": null,
+      "flow_entity_name": "Adjoua",
+      "age": null,
+      "appearance": {
+        "description": "Student child",
+        "hair": null,
+        "clothing": null
+      },
+      "reference_image": null,
+      "roles": [
+        "student"
+      ],
+      "voices": {
+        "fr-FR": {
+          "name": "Adjoua fr",
+          "base_voice": null,
+          "flow_voice_id": null,
+          "style": null
+        }
+      },
+      "reuse_registered_entity": false,
+      "notes": "Character identity and appearance must be confirmed before using a registered Flow character."
+    },
+    {
+      "id": "CHAR_004",
+      "name": "Lettre A vivante",
+      "flow_entity_id": null,
+      "flow_entity_name": "Lettre A vivante",
+      "age": null,
+      "appearance": {
+        "description": "Animated letter A",
+        "hair": null,
+        "clothing": "Colored letter A"
+      },
+      "reference_image": null,
+      "roles": [
+        "animated_object"
+      ],
+      "voices": {
+        "fr-FR": {
+          "name": "lettre A fr",
+          "base_voice": null,
+          "flow_voice_id": null,
+          "style": "Animated, cheerful"
+        }
+      },
+      "reuse_registered_entity": false,
+      "notes": "Animated letter character. Voice actor not yet assigned."
+    }
+  ],
+  "locations": [
+    {
+      "id": "LOC_001",
+      "name": "Classroom",
+      "description": "Bright Ivorian classroom with green chalkboard and wooden furniture",
+      "reference_image": null,
+      "maintain_consistency": true
+    }
+  ],
+  "scenes": [
+    {
+      "id": "SCENE_001",
+      "title": "Introduction",
+      "location_id": "LOC_001",
+      "clips": [
+        {
+          "id": "CLIP_001",
+          "order": 1,
+          "duration_seconds": 8,
+          "character_ids": [
+            "CHAR_001",
+            "CHAR_002",
+            "CHAR_003",
+            "CHAR_004"
+          ],
+          "action": "Animation 2D cartoon, style livre scolaire africain, classe africaine colorée et ensoleillée. La maîtresse en pagne wax entre avec un grand sourire. Le tableau noir s'illumine d'étincelles magiques. Les petits élèves Kofi et Adjoua sont assis, attentifs.",
+          "dialogue": {
+            "character_id": "CHAR_001",
+            "language": "fr-FR",
+            "text": "Bienvenue les enfants ! Aujourd'hui, on apprend une lettre magique : la lettre A !"
+          },
+          "camera": {
+            "shot": null,
+            "movement": null
+          },
+          "on_screen_text": "A",
+          "audio": {
+            "lip_sync": true,
+            "subtitles": false,
+            "additional_dialogue": false
+          }
+        }
+      ]
+    },
+    {
+      "id": "SCENE_002",
+      "title": "La lettre A vivante",
+      "location_id": "LOC_001",
+      "clips": [
+        {
+          "id": "CLIP_002",
+          "order": 2,
+          "duration_seconds": 8,
+          "character_ids": [
+            "CHAR_004"
+          ],
+          "action": "Animation 2D cartoon, style livre scolaire africain. Une grande lettre A colorée apparaît sur le tableau, devient un personnage vivant avec des yeux et un sourire, et saute joyeusement.",
+          "dialogue": {
+            "character_id": "CHAR_004",
+            "language": "fr-FR",
+            "text": "Coucou ! Je suis la lettre A !"
+          },
+          "camera": {
+            "shot": null,
+            "movement": null
+          },
+          "on_screen_text": "A",
+          "audio": {
+            "lip_sync": true,
+            "subtitles": false,
+            "additional_dialogue": false
+          }
+        }
+      ]
+    },
+    {
+      "id": "SCENE_003",
+      "title": "Le son",
+      "location_id": "LOC_001",
+      "clips": [
+        {
+          "id": "CLIP_003",
+          "order": 3,
+          "duration_seconds": 8,
+          "character_ids": [
+            "CHAR_001",
+            "CHAR_002",
+            "CHAR_003",
+            "CHAR_004"
+          ],
+          "action": "Animation 2D cartoon, style livre scolaire africain. La lettre A vivante brille fort et ouvre grand la bouche, des ondes sonores colorées sortent. Les élèves Kofi et Adjoua répètent en ouvrant la bouche.",
+          "dialogue": {
+            "character_id": "CHAR_004",
+            "language": "fr-FR",
+            "text": "Je chante : AAAAA ! Répète avec moi : aaaaa !"
+          },
+          "camera": {
+            "shot": null,
+            "movement": null
+          },
+          "on_screen_text": null,
+          "audio": {
+            "lip_sync": true,
+            "subtitles": false,
+            "additional_dialogue": false
+          }
+        }
+      ]
+    },
+    {
+      "id": "SCENE_004",
+      "title": "Mot 1 : Ananas",
+      "location_id": "LOC_001",
+      "clips": [
+        {
+          "id": "CLIP_004",
+          "order": 4,
+          "duration_seconds": 10,
+          "character_ids": [
+            "CHAR_001",
+            "CHAR_004"
+          ],
+          "action": "Un gros ananas apparaît à côté de la lettre A vivante et brille doucement. La maîtresse en pagne wax le montre.",
+          "dialogue": {
+            "character_id": "CHAR_001",
+            "language": "fr-FR",
+            "text": "A comme Ananas ! Aaa-nanas. On entend aaa au début !"
+          },
+          "camera": {
+            "shot": null,
+            "movement": null
+          },
+          "on_screen_text": null,
+          "audio": {
+            "lip_sync": true,
+            "subtitles": false,
+            "additional_dialogue": false
+          }
+        }
+      ]
+    },
+    {
+      "id": "SCENE_005",
+      "title": "Mot 2 : Avion",
+      "location_id": "LOC_001",
+      "clips": [
+        {
+          "id": "CLIP_005",
+          "order": 5,
+          "duration_seconds": 10,
+          "character_ids": [
+            "CHAR_001",
+            "CHAR_004"
+          ],
+          "action": "Un avion souriant traverse un ciel ensoleillé, à côté de la lettre A vivante. La maîtresse en pagne wax le montre.",
+          "dialogue": {
+            "character_id": "CHAR_001",
+            "language": "fr-FR",
+            "text": "A comme Avion ! Aaa-vion. Encore aaa !"
+          },
+          "camera": {
+            "shot": null,
+            "movement": null
+          },
+          "on_screen_text": null,
+          "audio": {
+            "lip_sync": true,
+            "subtitles": false,
+            "additional_dialogue": false
+          }
+        }
+      ]
+    },
+    {
+      "id": "SCENE_006",
+      "title": "Mot 3 : Abeille",
+      "location_id": "LOC_001",
+      "clips": [
+        {
+          "id": "CLIP_006",
+          "order": 6,
+          "duration_seconds": 10,
+          "character_ids": [
+            "CHAR_001",
+            "CHAR_004"
+          ],
+          "action": "Une abeille rigolote vole joyeusement autour de la lettre A vivante, dans un décor de nature ensoleillée. La maîtresse en pagne wax la montre.",
+          "dialogue": {
+            "character_id": "CHAR_001",
+            "language": "fr-FR",
+            "text": "A comme Abeille ! Aaa-beille. Toujours aaa au début !"
+          },
+          "camera": {
+            "shot": null,
+            "movement": null
+          },
+          "on_screen_text": null,
+          "audio": {
+            "lip_sync": true,
+            "subtitles": false,
+            "additional_dialogue": false
+          }
+        }
+      ]
+    },
+    {
+      "id": "SCENE_007",
+      "title": "Le défi de la lettre A",
+      "location_id": "LOC_001",
+      "clips": [
+        {
+          "id": "CLIP_007",
+          "order": 7,
+          "duration_seconds": 10,
+          "character_ids": [
+            "CHAR_004"
+          ],
+          "action": "La lettre A vivante se penche vers l'écran et pose une question à l'enfant. Trois petites images flottent : un ananas, un ballon, un avion. Point d'interrogation lumineux.",
+          "dialogue": {
+            "character_id": "CHAR_004",
+            "language": "fr-FR",
+            "text": "À toi maintenant ! Écoute bien... dans quels mots entends-tu ma chanson, aaa ?"
+          },
+          "camera": {
+            "shot": null,
+            "movement": null
+          },
+          "on_screen_text": null,
+          "audio": {
+            "lip_sync": true,
+            "subtitles": false,
+            "additional_dialogue": false
+          }
+        }
+      ]
+    },
+    {
+      "id": "SCENE_008",
+      "title": "Révision",
+      "location_id": "LOC_001",
+      "clips": [
+        {
+          "id": "CLIP_008",
+          "order": 8,
+          "duration_seconds": 10,
+          "character_ids": [
+            "CHAR_001",
+            "CHAR_002",
+            "CHAR_003",
+            "CHAR_004"
+          ],
+          "action": "Sur le tableau, les trois images reviennent : ananas, avion, abeille, avec la lettre A à côté de chacune. La maîtresse en pagne wax relit doucement. Les élèves répètent. Classe ensoleillée.",
+          "dialogue": {
+            "character_id": "CHAR_001",
+            "language": "fr-FR",
+            "text": "On révise : Ananas... Avion... Abeille ! Tous commencent par aaa !"
+          },
+          "camera": {
+            "shot": null,
+            "movement": null
+          },
+          "on_screen_text": null,
+          "audio": {
+            "lip_sync": true,
+            "subtitles": false,
+            "additional_dialogue": false
+          }
+        }
+      ]
+    },
+    {
+      "id": "SCENE_009",
+      "title": "Félicitations",
+      "location_id": "LOC_001",
+      "clips": [
+        {
+          "id": "CLIP_009",
+          "order": 9,
+          "duration_seconds": 8,
+          "character_ids": [
+            "CHAR_001",
+            "CHAR_002",
+            "CHAR_003",
+            "CHAR_004"
+          ],
+          "action": "Pluie d'étoiles dorées, la lettre A vivante danse avec Kofi et Adjoua, un badge médaille \"A\" apparaît en brillant. La maîtresse applaudit.",
+          "dialogue": {
+            "character_id": "CHAR_004",
+            "language": "fr-FR",
+            "text": "Bravo les enfants ! Vous avez appris la lettre A ! Vous gagnez le badge A !"
+          },
+          "camera": {
+            "shot": null,
+            "movement": null
+          },
+          "on_screen_text": null,
+          "audio": {
+            "lip_sync": true,
+            "subtitles": false,
+            "additional_dialogue": false
+          }
+        }
+      ]
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "QUIZ_001",
+      "type": "multiple_choice",
+      "prompt": "Quel son fait la lettre A : aaaaa ou ooooo ?",
+      "choices": [
+        "AAAAA",
+        "OOOOO"
+      ],
+      "correct_answer": "AAAAA",
+      "duration_seconds": 6,
+      "language": "fr-FR",
+      "on_screen_text": null
+    },
+    {
+      "id": "QUIZ_002",
+      "type": "multiple_choice",
+      "prompt": "Clique sur la lettre A !",
+      "choices": [
+        "A",
+        "O",
+        "B"
+      ],
+      "correct_answer": "A",
+      "duration_seconds": 6,
+      "language": "fr-FR",
+      "on_screen_text": null
+    },
+    {
+      "id": "QUIZ_003",
+      "type": "multiple_choice",
+      "prompt": "Quel mot commence par aaa : avion ou chien ?",
+      "choices": [
+        "Avion",
+        "Chien"
+      ],
+      "correct_answer": "Avion",
+      "duration_seconds": 7,
+      "language": "fr-FR",
+      "on_screen_text": null
+    },
+    {
+      "id": "QUIZ_004",
+      "type": "multiple_choice",
+      "prompt": "Quel animal commence par aaa : abeille ou chat ?",
+      "choices": [
+        "Abeille",
+        "Chat"
+      ],
+      "correct_answer": "Abeille",
+      "duration_seconds": 7,
+      "language": "fr-FR",
+      "on_screen_text": null
+    }
+  ],
+  "games": [
+    {
+      "id": "GAME_001",
+      "type": "repetition",
+      "prompt": "Écoute et répète après moi : aaaaa !",
+      "duration_seconds": 7,
+      "mini_games": 4,
+      "instructions": "Répète la séquence sonore.",
+      "language": "fr-FR"
+    },
+    {
+      "id": "GAME_002",
+      "type": "word_selection",
+      "prompt": "Touche le mot qui commence par aaa !",
+      "duration_seconds": 8,
+      "mini_games": 4,
+      "instructions": "Touche le mot qui commence par aaa.",
+      "language": "fr-FR"
+    },
+    {
+      "id": "GAME_003",
+      "type": "animal_hunt",
+      "prompt": "Clique sur l'animal qui commence par aaa !",
+      "duration_seconds": 8,
+      "mini_games": 4,
+      "instructions": "Clique sur l'animal qui commence par aaa.",
+      "language": "fr-FR"
+    },
+    {
+      "id": "GAME_004",
+      "type": "trace_letter",
+      "prompt": "Suis les pointillés pour écrire la lettre A !",
+      "duration_seconds": 8,
+      "mini_games": 4,
+      "instructions": "Suis les pointillés pour écrire la lettre A.",
+      "language": "fr-FR"
+    },
+    {
+      "id": "GAME_005",
+      "type": "catch_letter",
+      "prompt": "Pêche vite toutes les lettres A !",
+      "duration_seconds": 7,
+      "mini_games": 4,
+      "instructions": "Pêche vite toutes les lettres A.",
+      "language": "fr-FR"
+    }
+  ],
+  "quality_control": {
+    "check_character_consistency": true,
+    "check_clothing_consistency": true,
+    "check_voice_consistency": true,
+    "check_location_consistency": true,
+    "check_dialogue_accuracy": true,
+    "check_language_accuracy": true,
+    "check_lip_sync": true,
+    "check_educational_accuracy": true,
+    "check_on_screen_text": true,
+    "check_video_duration": true,
+    "check_visual_artifacts": true,
+    "max_attempts_per_clip": 3,
+    "regenerate_failed_clips_only": true,
+    "require_human_review_on_failure": true
+  },
+  "post_production": {
+    "assemble_validated_clips": true,
+    "assembly_tool": "FFmpeg",
+    "export_format": "mp4",
+    "keep_individual_clips": true,
+    "storage_provider": "Google Drive"
+  },
+  "notes": {
+    "unresolved_ids": [
+      "CHAR_002: Character identity and appearance must be confirmed before using a registered Flow character.",
+      "CHAR_003: Character identity and appearance must be confirmed before using a registered Flow character.",
+      "CHAR_004: Voice actor not yet assigned."
+    ],
+    "schema_extensions": {
+      "quizzes": {
+        "added": true,
+        "reason": "Extracted French source contains 4 audio-based multiple-choice quizzes",
+        "fields_added": [
+          "id",
+          "prompt",
+          "choices",
+          "correct_answer",
+          "duration_seconds"
+        ]
+      },
+      "games": {
+        "added": true,
+        "reason": "Extracted French source contains 5 interactive games",
+        "fields_added": [
+          "id",
+          "type",
+          "instructions",
+          "duration_seconds",
+          "mini_games"
+        ]
+      },
+      "character_roles": {
+        "added": true,
+        "reason": "Source describes teacher, students, and animated letter",
+        "roles": [
+          "teacher",
+          "student",
+          "animated_object"
+        ]
+      }
+    },
+    "human_review_required": [
+      "Confirm character identity and appearance for CHAR_002, CHAR_003, CHAR_004.",
+      "Confirm voice actor assignment for CHAR_004.",
+      "Confirm whether SCENE_001 and SCENE_009 should use CHAR_001 or CHAR_004 as the speaking character.",
+      "Confirm whether the French and English lessons should share the same character set."
+    ]
+  }
+}
