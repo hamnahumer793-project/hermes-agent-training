@@ -27,7 +27,7 @@ Character: Amina (age 7)
 ------------------------------------------------------------------------------
 VISUAL ACTION
 ------------------------------------------------------------------------------
-Teacher stands beside the board. Five colourful objects appear one by one, each labelled with its number and French word as the teacher encourages the children to count along.
+Amina, a student helper, stands beside the board. Five colourful objects appear one by one, each labelled with its number and French word as Amina encourages the children to count along.
 
 ------------------------------------------------------------------------------
 DIALOGUE (spoken, on-screen lip-sync)

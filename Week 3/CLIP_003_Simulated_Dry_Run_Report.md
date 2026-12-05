@@ -5,6 +5,8 @@
 **Document type:** Simulated dry-run report
 **Status:** Simulated dry run – **NOT executed as a real generation**. No Google Flow submission, no paid API call, no credit usage.
 
+**Update note:** This is a historical simulated dry-run record. Later documentation updates did not modify any seven corrected files; this document itself has been updated for accuracy.
+
 ---
 
 ## 1. JSON retrieval and scene identification
@@ -35,7 +37,7 @@ This step is completed successfully; it is a read-only inspection of an existing
 | Output count | 1 |
 | Target resolution | 1080p |
 | Visual style | 3D educational cartoon |
-| Action (visual instructions) | "Teacher stands beside the board. Five colourful objects appear one by one, each labelled with its number and French word as the teacher encourages the children to count along." |
+| Action (visual instructions) | "Amina (student helper) stands beside the board. Five colourful objects appear one by one, each labelled with its number and French word as Amina encourages the children to count along." |
 | Dialogue | language `fr-FR`; text `"Bonjour les enfants ! Comptons ensemble : un, deux, trois, quatre, cinq !"` |
 | Camera | shot `medium shot`, movement `slow zoom in` |
 | On-screen text | `1 – 2 – 3 – 4 – 5` |
@@ -85,8 +87,8 @@ Visual style: 3D educational cartoon
 Character: CHAR_001 (Amina)
 Location: LOC_001 (Classroom)
 
-Action: Teacher stands beside the board. Five colourful objects appear one by one,
-        each labelled with its number and French word as the teacher encourages the children to count along.
+Action: Amina (student helper) stands beside the board. Five colourful objects appear one by one,
+        each labelled with its number and French word as Amina encourages the children to count along.
 
 Dialogue (fr-FR): Bonjour les enfants ! Comptons ensemble : un, deux, trois, quatre, cinq !
 
@@ -139,9 +141,9 @@ This approves the *content for review* only; it does **not** submit anything to 
 
 ---
 
-## 7. Telegram approval not configured
+## 7. Telegram approval — channel live, callback path not verified
 
-Telegram approval is **NOT configured** in this environment. No Telegram bot token, chat ID, or relay wiring exists. No two-button APPROVE/REJECT flow is available via Telegram. The approval checkpoint above is a **simulated** out-of-band confirmation captured directly in chat, not via Telegram.
+The Telegram approval channel is live: a real test message with APPROVE/REJECT buttons was delivered (message 36). However, the callback → decision-handling path is **NOT VERIFIED** — no real button press has been observed. The approval checkpoint above is therefore a **simulated** out-of-band confirmation, not an end-to-end Telegram callback.
 
 ---
 
@@ -164,7 +166,7 @@ The workflow stopped at the **safety gate immediately before paid generation**.
 - ✅ Hypothetical prompt prepared — **DRY RUN, NOT SUBMITTED**
 - ✅ ID resolution checked — unresolved
 - ✅ Simulated human approval checkpoint prepared
-- ✅ Telegram approval noted — not configured
+- ✅ Telegram approval noted — channel live; callback path NOT VERIFIED (no real press)
 - ⛔ **Generation NOT submitted** — nothing sent to Google Flow, no credits used
 
 ---
@@ -193,11 +195,11 @@ The workflow stopped at the **safety gate immediately before paid generation**.
 | Build hypothetical prompt | ✅ Completed — DRY RUN, shown for review |
 | Check character/voice IDs | ✅ Completed — unresolved |
 | Simulated human approval checkpoint | ✅ Completed — simulated, for review |
-| Telegram approval | ❌ **NOT configured** — unavailable integration |
+| Telegram approval | ⚠️ Channel live with an APPROVE/REJECT test message; callback → decision-handling path **NOT VERIFIED** (no real press yet) |
 | Google Flow integration availability | ❌ **Not verified** — unavailable/unknown integration |
 | Actual video generation | ❌ **Not performed** — no request made |
 
-**Summary:** This document records a **safe, simulated dry run**. It contains a hypothetical prompt for review and clearly identifies the integrations that are unavailable (Telegram approval, Google Flow) and the IDs that are unresolved. No video was generated, no paid API was called, and no credits were spent. The workflow stopped at the exact point before generation.
+**Summary:** This document records a **safe, simulated dry run**. It contains a hypothetical prompt for review and clearly identifies Google Flow integration as unavailable, the unresolved IDs, and the fact that the Telegram approval channel is live only through a test message — the callback → decision-handling path is NOT VERIFIED. No video was generated, no paid API was called, and no credits were spent. The workflow stopped at the exact point before generation.
 
 ---
 

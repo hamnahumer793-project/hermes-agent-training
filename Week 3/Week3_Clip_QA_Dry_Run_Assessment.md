@@ -5,6 +5,8 @@
 **Scope:** Every clip available in the environment at assessment time.
 **Mode:** DRY RUN. No clip was generated. No clip was regenerated. No credits were spent.
 
+> **HISTORICAL 4 DECEMBER BASELINE.** This ten-criterion assessment recorded **6 PASS / 3 NOT VERIFIED / 1 minor FAIL per clip**, with duration **7.93 s** recorded as a minor FAIL against an exact 8.00 s target. It predates the 5 December **14-item `Video_QA_Checklist.md`** (**10 PASS / 4 NOT VERIFIED or PENDING**) and the Whisper/human dialogue verification (`Whisper_Investigation_Report.md`). Use those for current status. This report is retained for historical evidence; do not delete it. Duration is **PASS within the agreed ±0.10-second tolerance** in the current checklist, so the old "FAIL (minor)" is not the current result.
+
 ---
 
 ## 1. What was available
@@ -117,7 +119,7 @@ A filesystem sweep of the project folder, the user profile and common media loca
 | Eight-second duration | **FAIL (minor, 7.93 s)** | **FAIL (minor, 7.93 s)** | ffprobe |
 | Visual quality and continuity | PASS | PASS | Frame inspection |
 
-**Tally:** 6 PASS / 3 NOT VERIFIED / 1 minor FAIL per clip (the FAIL is the same duration issue on both).
+**Historical tally:** 6 PASS / 3 NOT VERIFIED / 1 minor FAIL per clip (the FAIL is the same duration issue on both; superseded by the current 14-item checklist).
 
 **Failures requiring a prompt correction:** duration shortfall (both clips); CLIP_001 scope contamination by the airplane illustration (Amina reference only); opening/closing action framing (minor, optional).
 
@@ -140,7 +142,7 @@ A filesystem sweep of the project folder, the user profile and common media loca
 - Generated-clip QA: **not performed — no generated clips exist**.
 - Regeneration: **not performed — not authorised, nothing to regenerate**.
 - Prompt corrections recorded: **3** (duration constraint; CLIP_001 scope/negative prompt; optional framing constraint).
-- These corrections are proposals only. They must be applied in the prompt source only if and when generation is authorised and a clip actually fails.
+- These corrections were proposals only as of 4 December. The approved seven-file correction later applied additional source/prompt corrections (CLIP_002 camera set; CLIP_003/CLIP_004 Amina/CHAR_001 action/role wording); the seven files are hash-verified and unchanged since then.
 
 ---
 

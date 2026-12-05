@@ -22,7 +22,7 @@
 | Duration | 8 seconds |
 | Character IDs | `CHAR_001` |
 | Location ID | `LOC_001` |
-| Action (visual instructions) | "Teacher stands beside the board. Three colourful geometric shapes appear one by one: cercle, triangle, carré, while the teacher points to each shape and introduces its French name." |
+| Action (visual instructions) | "Amina (student helper) stands beside the board. Three colourful geometric shapes appear one by one: cercle, triangle, carré, while Amina points to each shape and introduces its French name." |
 | French dialogue | "Découvrons les formes ! Voici un cercle, un triangle et un carré !" |
 | Dialogue language | fr-FR |
 | Camera | shot `medium shot`, movement `slow zoom in` |
@@ -93,8 +93,8 @@ Character: CHAR_001 (Amina)
 Location: LOC_001 (Classroom)
 Scene: SCENE_004 (Les formes géométriques)
 
-Action: Teacher stands beside the board. Three colourful geometric shapes appear one by one:
-cercle, triangle, carré. Teacher points to each shape and introduces its French name.
+Action: Amina (student helper) stands beside the board. Three colourful geometric shapes appear one by one:
+cercle, triangle, carré. Amina points to each shape and introduces its French name.
 
 French dialogue (fr-FR): Découvrons les formes ! Voici un cercle, un triangle et un carré !
 
@@ -143,7 +143,7 @@ This prompt was constructed for **review only** and was **not** submitted to Goo
 
 **Important:** This is a simulated approval step only. It does **not** submit anything. The workflow **requires explicit human approval before any paid generation** — this is a mandatory gate.
 
-**Note on Telegram:** Telegram approval is **not configured** in this environment. This checkpoint is a simulated out-of-band confirmation in chat, not a Telegram flow.
+**Note on Telegram:** The Telegram approval channel is live with a real APPROVE/REJECT test message, but the callback → decision-handling path is **NOT VERIFIED** (no real press). This checkpoint is therefore a simulated out-of-band confirmation, not an end-to-end Telegram callback.
 
 ---
 
@@ -156,23 +156,23 @@ This prompt was constructed for **review only** and was **not** submitted to Goo
 | 3 | Run `validate_additional_scenarios.py` | ✅ PASS (3 warnings) |
 | 4 | Prepare hypothetical Flow prompt | ✅ Done — DRY RUN, NOT SUBMITTED |
 | 5 | Check unresolved character/voice IDs | ✅ Done — `flow_entity_id` and `flow_voice_id` unresolved |
-| 6 | Simulate human approval gate | ✅ Shown — Telegram not configured |
+| 6 | Simulate human approval gate | ✅ Shown — Telegram channel live with APPROVE/REJECT test message; callback path NOT VERIFIED (no real press) |
 | 7 | Submit to Google Flow | ❌ **NOT submitted** — stopped before generation |
 | 8 | Generate video | ❌ **Not performed** — nothing generated, no credits spent |
-| 9 | Modify project files | ❌ **No files modified** |
+| 9 | Modify project files | ❌ No project files modified by this dry run (subsequent documentation updates are separate) |
 
 **Blockers:**
 - Google Flow integration is unverified/unavailable.
 - `flow_entity_id` (CHAR_001) and `flow_voice_id` (amina fr) are unresolved (`null`).
-- Telegram approval is not configured.
-- Audio/STT tooling is unavailable for dialogue verification.
+- Telegram approval channel is live with an APPROVE/REJECT test message; the callback → decision-handling path is NOT VERIFIED until a real press.
+- Whisper/human verification covers dialogue and language; pronunciation, lip-sync and audio-quality checks remain NOT VERIFIED.
 
 **Warnings:**
 - Flow voice ID unresolved for Amina (fr-FR).
 - Flow voice ID unresolved for Amina (en-US).
 - Flow character entity ID unresolved for Amina.
 
-**No files were created, modified, or deleted other than `Clip_004_Dry_Run_Report.md` (this document).**
+**No project source or media files were created, modified, or deleted by this dry run. This documentation update has since changed `Clip_004_Dry_Run_Report.md` and other documentation files; the seven corrected files were not modified.**
 
 ---
 

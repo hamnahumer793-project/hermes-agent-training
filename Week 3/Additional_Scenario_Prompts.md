@@ -24,13 +24,13 @@ A bright, colourful kindergarten classroom with a clean teaching board and child
 
 ## 3. Character
 
-A friendly female teacher introduces the numbers.
+Amina, a friendly student helper, introduces the numbers. She is the same CHAR_001 character: young African girl, braided hair with colorful beads, yellow dress.
 
-Character identity and appearance must be confirmed before reusing a registered Flow character. Do not invent a Flow entity ID.
+Use the existing CHAR_001 character. Do not create a new teacher character or invent a Flow entity ID.
 
 ## 4. Visual Action
 
-The teacher stands beside the board. Five colourful objects appear one by one.
+Amina, a student helper, stands beside the board. Five colourful objects appear one by one.
 
 As each object appears, its corresponding number is displayed clearly:
 
@@ -40,7 +40,7 @@ As each object appears, its corresponding number is displayed clearly:
 4 – Quatre  
 5 – Cinq
 
-The teacher points towards the objects and encourages children to count along.
+Amina points towards the objects and encourages children to count along.
 
 ## 5. French Dialogue
 
@@ -83,9 +83,9 @@ A bright, colourful kindergarten classroom with a teaching board.
 
 ## 3. Character
 
-A friendly female teacher introduces the shapes.
+Amina, a friendly student helper, introduces the shapes. She is the same CHAR_001 character: young African girl, braided hair with colorful beads, yellow dress.
 
-Character identity and appearance must be confirmed before reusing a registered Flow character. Do not invent a Flow entity ID.
+Use the existing CHAR_001 character. Do not create a new teacher character or invent a Flow entity ID.
 
 ## 4. Visual Action
 
@@ -95,7 +95,7 @@ Three colourful geometric shapes appear clearly on the board, one at a time:
 - Un triangle
 - Un carré
 
-The teacher points to each shape while introducing its name.
+Amina points to each shape while introducing its name.
 
 ## 5. French Dialogue
 
@@ -141,7 +141,7 @@ Medium shot showing the teacher and the three shapes clearly.
 
 ## Outstanding Items
 
-- Confirm the character to be used in both scenarios.
+- Character resolved: Amina (CHAR_001) as the student helper in both scenarios.
 - Confirm the available Flow voice.
 - Convert these drafts into the agreed JSON V1 structure.
 - Validate the resulting JSON before any video generation.

@@ -5,6 +5,8 @@
 **Reference videos:** Amina clip and Chalk Girl clip
 **Status:** Audio transcription **NOT performed** — no suitable local/built-in Windows speech-to-text tool is available.
 
+> **Historical dialogue-transcription notice:** This report records the pre-Whisper state: no STT was available at the time. Current evidence: `Whisper_Investigation_Report.md` (human-confirmed dialogue and language) and `Video_QA_Checklist.md` (current 14-item QA: 10 PASS / 4 NOT VERIFIED or PENDING; duration 7.930 s PASS within ±0.10 s). The report's audio-track accessibility findings remain valid; its "no dialogue transcribed" statement is historical, not the current dialogue-verification result.
+
 ---
 
 ## 1. Summary

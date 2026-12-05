@@ -107,6 +107,10 @@
                         "language": "fr-FR",
                         "text": "Regardez l'avion. Avion commence par A."
                     },
+                    "camera": {
+                        "shot": "medium shot",
+                        "movement": "slow zoom in"
+                    },
                     "on_screen_text": "A",
                     "audio": {
                         "lip_sync": true,

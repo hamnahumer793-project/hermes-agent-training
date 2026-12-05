@@ -8,7 +8,7 @@
 
 ## 0. Scope & guardrails
 
-This report is a **read-only, dry-run investigation**. It does **not** submit anything to Google Flow, does **not** generate a video, does **not** spend credits, and does **not** purchase anything. No project files were changed or deleted.
+This report is a **read-only, dry-run investigation**. It does **not** submit anything to Google Flow, does **not** generate a video, does **not** spend credits, and does **not** purchase anything. The dry run itself changed no project files. This documentation update has since changed report files only; no seven corrected files were modified.
 
 Files inspected:
 1. `JSON_V1_Week3.json`
@@ -125,7 +125,7 @@ Each step above is marked pending approval or manual input.
 - `order`: `1`
 - `duration_seconds`: `8`
 - `character_ids`: [`CHAR_001`]
-- `action`: *"Teacher stands beside the board. Five colourful objects appear one by one, each labelled with its number and French word as the teacher encourages the children to count along."*
+- `action`: *"Amina (student helper) stands beside the board. Five colourful objects appear one by one, each labelled with its number and French word as Amina encourages the children to count along."*
 - `dialogue`: `{ "character_id": "CHAR_001", "language": "fr-FR", "text": "Bonjour les enfants ! Comptons ensemble : un, deux, trois, quatre, cinq !" }`
 - Camera: `[{"shot": "medium shot", "movement": "slow zoom in"}]`
 - `on_screen_text`: `"1 – 2 – 3 – 4 – 5"`
@@ -134,7 +134,7 @@ Each step above is marked pending approval or manual input.
 **Stream-prompt text (what would be submitted to Flow):**
 
 > 3D educational cartoon, 16:9, 1080p, 8 seconds.
-> Teacher (Amina) stands beside a bright colourful kindergarten board. Five colourful objects appear one by one, each labelled with its number and French word, as the teacher encourages the children to count along.
+> Amina (student helper) stands beside a bright colourful kindergarten board. Five colourful objects appear one by one, each labelled with its number and French word, as Amina encourages the children to count along.
 > French dialogue (fr-FR): "Bonjour les enfants ! Comptons ensemble : un, deux, trois, quatre, cinq !"
 > On-screen text: 1 – 2 – 3 – 4 – 5
 > Lip-sync enabled; no additional dialogue.
@@ -153,7 +153,7 @@ The following **must be resolved before any Flow submission**:
 | Amina (`CHAR_001`) French voice Flow ID (`voices.fr-FR.flow_voice_id`) | `null` | **Pending** — must be taken from Flow voice list |
 | Amina (`CHAR_001`) English voice Flow ID (`voices.en-US.flow_voice_id`) | `null` | **Pending** — status `not_created` |
 | Amina's `flow_entity_name` | `"Amina"` | set, but no matching `flow_entity_id` |
-| Camera framing for new clips | (medium shot / slow zoom in set in JSON) | Confirm against reference before generation |
+| Camera framing for new clips | Set in JSON (`medium shot` / `slow zoom in`) | Confirm against reference before generation; no missing setting |
 
 Per `Amina_Clip_Prompts.md` (§141): *"These details must be confirmed before generation. No IDs or missing settings have been invented."* — no id is invented here.
 
@@ -163,7 +163,7 @@ Per `Amina_Clip_Prompts.md` (§141): *"These details must be confirmed before ge
 
 Before the Flow (Veo) call is constructed or submitted, **both** of the following must hold:
 
-1. **Project-level approval (Hermes side).** The user must explicitly APPROVE the dry-run submission. The project records already require this before paid generation. (Automated Telegram APPROVE/REJECT is *not yet* available, so this approval is currently manual / documented-in-report.)
+1. **Project-level approval (Hermes side).** The user must explicitly APPROVE the dry-run submission. The project records already require this before paid generation. The Telegram approval channel is live with an APPROVE/REJECT test message, but the callback → decision-handling path is **NOT VERIFIED**; until a real press is confirmed, treat approval as manual / documented-in-report.
 2. **Google-side approvals.**
    - Google OAuth consent authorisation (sign-in + app access approval).
    - Google Cloud project must have the **video-generation API enabled**.
@@ -179,4 +179,4 @@ Before the Flow (Veo) call is constructed or submitted, **both** of the followin
 - **Hermes can open/submit/retrieve from Flow:** NO. No such tool exists yet.
 - **Manual/approval steps:** Google OAuth consent, Google Cloud API enablement, project approval before paid generation, post-generation human review.
 - **CLIP_003 submission payload:** ready to present (see Section 5), but blocked on unresolved Flow character/voice IDs.
-- **Dry run status:** ✅ COMPLETED — no submission, no generation, no spend, no files changed.
+- **Dry run status:** ✅ COMPLETED — no submission, no generation, no spend. This documentation update changed report files only; no seven corrected files were modified.

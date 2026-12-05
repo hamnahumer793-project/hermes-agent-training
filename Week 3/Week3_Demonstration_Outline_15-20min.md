@@ -128,15 +128,15 @@ python3 -m unittest test_scenario_to_prompt -v
 
 ## 6. Clip retrieval and quality checks — 3 min
 
-**Set expectations first:** "There are no generated clips. The only videos that exist are the two references. So this is a dry-run QA of the references — actual inspection, not a template."
+**Set expectations first:** "There are no generated clips. The only videos that exist are the two reference/source clips — they are not reproduced videos. So this is a dry-run QA of the references — actual inspection, not a template."
 
-**Show:** `Week3_Clip_QA_Dry_Run_Assessment.md`, specifically the results table.
+**Show:** `Week3_Clip_QA_Dry_Run_Assessment.md` as the **historical 4 December** ten-criterion record, and `Video_QA_Checklist.md` / `Whisper_Investigation_Report.md` as the current 14-item and Whisper evidence.
 
-**Say:** "Two clips, ten criteria each. Six pass, three can't be verified, one fails — and the failure is minor: both references are 7.93 seconds against an 8.00 target. The three unverifiable ones are voice, pronunciation and lip-sync, because there's no speech-to-text or sync tooling here. I recorded them as NOT VERIFIED rather than marking them pass. That's the rule: nothing passes that wasn't inspected."
+**Say:** "There are two QA records. The historical 4 December ten-criterion dry run was 6 PASS / 3 NOT VERIFIED / 1 minor FAIL per clip, and it is retained as history only. The current 5 December 14-item checklist is 10 PASS / 4 NOT VERIFIED or PENDING. Duration is 7.930 seconds — PASS within the agreed ±0.10-second tolerance, not a failure. Whisper transcription and human verification confirm dialogue and language; pronunciation, lip-sync and audio quality remain NOT VERIFIED. The four NOT VERIFIED or PENDING items are character actions, pronunciation, lip-sync and audio quality."
 
-**Show the duration evidence:** `ffprobe` output (1280×720, 24 fps, 190 frames, 7.93 s).
+**Show the duration evidence:** `ffprobe` output (1280×720, 24 fps, 190 frames, 7.930 s) and the ±0.10-second tolerance note.
 
-**Show the corrections:** the three proposed prompt corrections, and be clear they are **proposals only** — nothing was regenerated.
+**Show the corrections:** the three QA-proposed prompt corrections and the approved seven-file corrections (CLIP_002 camera set; CLIP_003/CLIP_004 use Amina/CHAR_001 and the updated action/role wording). Be clear these are source/prompt corrections; no video was regenerated.
 
 **Say:** "Regeneration needs your approval and there's nothing to regenerate anyway. The three-attempt cap per clip is recorded and enforced in the JSON quality-control block."
 
@@ -154,9 +154,9 @@ python3 -m unittest test_scenario_to_prompt -v
 
 1. No Flow integration or credentials.
 2. No authenticated browser session for your existing project.
-3. No speech-to-text, so audio QA is impossible.
+3. Pronunciation, lip-sync and audio quality remain NOT VERIFIED; Whisper/human verification covers dialogue and language.
 4. Telegram callback path pending your button press.
-5. No GitHub repository, `gh`, or credentials.
+5. The GitHub repository exists at `0e56e96`, but the seven corrections and documentation updates are local-only; commit/push needs your explicit go-ahead.
 
 **Next steps, framed as decisions for the user, not tasks you'll quietly do:**
 
@@ -164,8 +164,8 @@ python3 -m unittest test_scenario_to_prompt -v
 - Sign in to Flow inside the Hermes browser, or authorise attaching to your Chrome profile.
 - Press APPROVE/REJECT on message 36 to complete the callback test.
 - Supply the three IDs, or confirm they stay unresolved until entities exist.
-- Decide on GitHub: I won't create a repo or push without your explicit go-ahead.
-- Decide whether to add the missing CLIP_002 camera setting to the JSON.
+- Decide on publication: the repo exists at `0e56e96`; I will not commit or push without your explicit go-ahead.
+- Confirm the CLIP_002 camera (`medium shot` / `slow zoom in`) for generation; it is already set in the JSON/prompts.
 
 **Close with:** "The pipeline is real and tested up to the gate. What's missing is authorisation and credentials, not code. I've deliberately left every blocked item labelled as blocked."
 
@@ -188,7 +188,7 @@ ffprobe -v error -show_entries format=duration -show_entries stream=width,height
 - "I generated / submitted / retrieved a clip." — Nothing was generated or submitted.
 - "The Telegram approval flow works end to end." — The send/UI works; the callback path is unverified.
 - "Hermes can access my Flow project." — The browser is isolated and has no login.
-- "Voice, pronunciation or lip-sync passed." — They are NOT VERIFIED.
+- "Voice, pronunciation or lip-sync passed." — Pronunciation, lip-sync and audio quality remain NOT VERIFIED; Whisper/human verification covers dialogue and language.
 - "Everything is ready to go." — The gate is closed by design and stays closed without credentials and approval.
 
 ## Appendix C — if asked "can't you just do it?"

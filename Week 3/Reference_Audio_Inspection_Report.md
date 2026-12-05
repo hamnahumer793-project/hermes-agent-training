@@ -5,6 +5,8 @@
 **Purpose:** Inspect the audio tracks of both reference videos and determine whether audio verification (dialogue extraction, language identification, pronunciation, voice characteristics) is possible.
 **Scope:** Amina reference video and Chalk Girl reference video.
 
+> **Historical audio-inspection notice:** This report was written before Whisper transcription and human dialogue verification. Its "no STT" finding is historical. Current evidence: `Whisper_Investigation_Report.md` (human-confirmed dialogue and language) and `Video_QA_Checklist.md` (current 14-item QA: 10 PASS / 4 NOT VERIFIED or PENDING; duration 7.930 s PASS within ±0.10 s). The audio-track accessibility findings remain valid.
+
 ---
 
 ## 1. Audio Track Accessibility — Verified

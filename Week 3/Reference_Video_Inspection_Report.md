@@ -12,6 +12,8 @@
 
 > **Inspector's note:** Visual analysis was performed by extracting one still per second (7 per video, at 1280×720@24fps) and reading every frame with the image-analysis tool. All **14 of 14 frames were successfully analysed** (three initially returned HTTP 429 — rate limit — and were retried successfully). Findings are grounded in the frames actually read; anything that could not be read is marked unverified.
 
+> **Historical video-inspection notice:** This report predates Whisper transcription and human dialogue verification. Its visual findings remain valid. Current dialogue/audio evidence: `Whisper_Investigation_Report.md` (human-confirmed dialogue and language) and `Video_QA_Checklist.md` (current 14-item QA: 10 PASS / 4 NOT VERIFIED or PENDING; duration 7.930 s PASS within ±0.10 s). The "dialogue unverified" language is historical for those specific checks.
+
 ---
 
 ## 1. Technical specifications of both reference videos

@@ -27,7 +27,7 @@ Character: Amina (age 7)
 ------------------------------------------------------------------------------
 VISUAL ACTION
 ------------------------------------------------------------------------------
-Teacher stands beside the board. Three colourful geometric shapes appear one by one: cercle, triangle, carré, while the teacher points to each shape and introduces its French name.
+Amina, a student helper, stands beside the board. Three colourful geometric shapes appear one by one: cercle, triangle, carré, while Amina points to each shape and introduces its French name.
 
 ------------------------------------------------------------------------------
 DIALOGUE (spoken, on-screen lip-sync)

@@ -107,7 +107,8 @@ A
 
 ### Camera
 
-The JSON V1 file does not specify camera settings for this clip. Camera framing should be confirmed before generation.
+- Shot: Medium shot
+- Movement: Slow zoom in
 
 ### Continuity Requirements
 
@@ -136,7 +137,7 @@ Make the relationship between the letter A and the word avion clear for young le
 - Amina's Google Flow character entity ID is not available in JSON V1.
 - French voice Flow ID is not available.
 - English voice is marked as not created.
-- Camera settings for Clip 2 are not specified.
+- Camera settings for Clip 2: medium shot / slow zoom in (confirmed).
 
 These details must be confirmed before generation. No IDs or missing settings have been invented.
 

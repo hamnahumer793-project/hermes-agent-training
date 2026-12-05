@@ -1,5 +1,7 @@
 # Reference Video Review – Week 3 Education Project
 
+> **Historical reference-inspection notice:** This report was written before Whisper transcription and human dialogue verification. Its audio/dialogue statements are historical. Current evidence: `Whisper_Investigation_Report.md` (human-confirmed dialogue and language) and `Video_QA_Checklist.md` (current 14-item QA: 10 PASS / 4 NOT VERIFIED or PENDING; duration 7.930 s PASS within ±0.10 s). The reference/video inspection findings themselves remain valid.
+
 ## 1. Amina Reference Clip
 
 **Description:** A 3D animated educational video featuring Amina (a young Black girl, ~5–7 years, dark brown skin, round face with rosy cheeks) in a bright sunlit classroom. She wears a yellow A-line dress with a patterned print, and has dark black hair in many small neat box braids with colourful beads (pink, blue, yellow, green, purple, orange).

@@ -11,7 +11,7 @@
 
 **Note on file scope:** `JSON_V1_Week3.json` is the original 2-clip template. `Additional_Scenarios_V1.json` extends it to 4 clips. The "four clips" audited below are `CLIP_001`, `CLIP_002`, `CLIP_003`, and `CLIP_004`.
 
-**Status:** Read-only consistency audit. No files were edited or overwritten. The four source files were preserved exactly as they are.
+**Status:** Read-only consistency audit, updated 6 December 2026 after the approved seven-file correction. The original audit made no edits; after that correction the JSON/prompt files were updated and their approved SHA-256 hashes were rechecked. This document reflects the corrected files.
 
 ---
 
@@ -104,14 +104,14 @@ All four clips are **8 seconds** in the JSON, the Amina prompt file, and the add
 
 | Item | Status | How it is handled |
 |---|---|---|
-| **Camera — CLIP_002** | ⚠️ **Missing/unspecified** | `Amina_Clip_Prompts.md` explicitly flags: *"The JSON V1 file does not specify camera settings for this clip. Camera framing should be confirmed before generation."* No camera is invented. |
+| **Camera — CLIP_002** | ✅ Specified | `Amina_Clip_Prompts.md` and `JSON_V1_Week3.json` use `medium shot` / `slow zoom in`; no camera is missing or invented. |
 | Camera — CLIP_001, CLIP_003, CLIP_004 | ✅ Specified | `medium shot`, `slow zoom in` present in both JSON and prompt files. |
 | **Character ID — all clips** | ✅ Present | All four clips use `CHAR_001` (Amina). No character ID is missing. |
 | **Character/film flow entity ID** | ⚠️ **Unresolved** | `flow_entity_id` is `null` for `CHAR_001`. Flagged as a warning by the validation script; not invented. |
 | **French voice ID** | ⚠️ **Unresolved** | `flow_voice_id` is `null` for `amina fr` (fr-FR). Flagged as a warning; no voice ID invented. |
 | **English voice** | ⚠️ `not_created` | `Amina_EN` marked `not_created`; not used in any prompt. |
 
-**Verdict: PASS.** Missing/internal IDs are either present (`CHAR_001` for all clips) or clearly flagged as unresolved (`flow_entity_id`, `flow_voice_id`), and no values are invented. The one genuinely missing field (camera for CLIP_002) is explicitly flagged in the prompt file.
+**Verdict: PASS.** Missing/internal IDs are either present (`CHAR_001` for all clips) or clearly flagged as unresolved (`flow_entity_id`, `flow_voice_id`), and no values are invented. The previously missing camera field for CLIP_002 has been set (`medium shot` / `slow zoom in`); no camera is missing.
 
 ---
 
@@ -124,7 +124,7 @@ All four clips are **8 seconds** in the JSON, the Amina prompt file, and the add
 | 3. French dialogue matches JSON | ✅ PASS | Exact character-for-character |
 | 4. Counting/shapes age-appropriate & correct | ✅ PASS | Minor non-blocking action-text wording note only |
 | 5. French/English voices not mixed | ✅ PASS | en-US voice not_created; never used |
-| 6. Missing IDs flagged, none invented | ✅ PASS | Camera for CLIP_002 flagged; Flow IDs flagged as null |
+| 6. Missing IDs flagged, none invented | ✅ PASS | Camera for CLIP_002 is set; Flow IDs flagged as null. The seven-file correction set the camera and applied the CLIP_003/004 Amina/CHAR_001 consistency. |
 
 **Overall:** **CONSISTENT.** No blocking discrepancies found between the JSON files and the prompt documents.
 
@@ -136,7 +136,7 @@ These are informational, not blocking consistency issues:
 
 - **CLIP_003 / CLIP_004 geometry wording:** the shapes are recorded as `cercle, triangle, carré` in the JSON, but validation of the extended JSON relies on the correct order and correct shape names (which match). No change needed.
 - **Flow character entity ID and French voice ID** remain unresolved (`null`). These must be confirmed before any generation.
-- **Camera for CLIP_002** is not specified in JSON V1 and is flagged for confirmation in `Amina_Clip_Prompts.md`.
+- **Camera for CLIP_002** is now specified (`medium shot` / `slow zoom in`) in the JSON and prompts; confirm against the reference before generation.
 
 ---
 

@@ -107,6 +107,10 @@
                         "language": "fr-FR",
                         "text": "Regardez l'avion. Avion commence par A."
                     },
+                    "camera": {
+                        "shot": "medium shot",
+                        "movement": "slow zoom in"
+                    },
                     "on_screen_text": "A",
                     "audio": {
                         "lip_sync": true,
@@ -128,7 +132,7 @@
                     "character_ids": [
                         "CHAR_001"
                     ],
-                    "action": "Teacher stands beside the board. Five colourful objects appear one by one, each labelled with its number and French word as the teacher encourages the children to count along.",
+                    "action": "Amina, a student helper, stands beside the board. Five colourful objects appear one by one, each labelled with its number and French word as Amina encourages the children to count along.",
                     "dialogue": {
                         "character_id": "CHAR_001",
                         "language": "fr-FR",
@@ -159,7 +163,7 @@
                     "character_ids": [
                         "CHAR_001"
                     ],
-                    "action": "Teacher stands beside the board. Three colourful geometric shapes appear one by one: cercle, triangle, carré, while the teacher points to each shape and introduces its French name.",
+                    "action": "Amina, a student helper, stands beside the board. Three colourful geometric shapes appear one by one: cercle, triangle, carré, while Amina points to each shape and introduces its French name.",
                     "dialogue": {
                         "character_id": "CHAR_001",
                         "language": "fr-FR",
