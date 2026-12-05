@@ -2,6 +2,8 @@
 import json
 from pathlib import Path
 
+from video_envelope import PASS, check_reference_videos
+
 JSON_FILE = Path(__file__).parent / "JSON_V1_Week3.json"
 
 
@@ -146,5 +148,35 @@ def validate_json():
             print("-", warning)
 
 
+def print_reference_video_envelope() -> None:
+    print()
+    print("Reference video technical envelope (read-only FFprobe)")
+    print("JSON target: 8.00 s ±0.10 s (JSON_V1_Week3.json / CLIP_001–CLIP_002)")
+    print("=" * 78)
+
+    try:
+        videos = check_reference_videos()
+    except Exception as exc:
+        print(f"NOT VERIFIED: video envelope helper failed: {exc}")
+        return
+
+    for video in videos:
+        print(f"\n{video.name}")
+        print(f"  {video.path}")
+        if video.note:
+            print(f"  Note: {video.note}")
+        for check in video.checks:
+            print(
+                f"  [{check.status}] {check.check} "
+                f"— measured: {check.measured}; expected: {check.expected}"
+            )
+        passed = sum(1 for check in video.checks if check.status == PASS)
+        print(
+            f"  Result: {passed}/{len(video.checks)} checks PASS; "
+            f"{'ALL PASS' if video.all_pass else 'FAIL/NOT VERIFIED PRESENT'}"
+        )
+
+
 if __name__ == "__main__":
     validate_json()
+    print_reference_video_envelope()
