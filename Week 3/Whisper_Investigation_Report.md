@@ -1,9 +1,10 @@
 # Whisper Investigation Report
 
 **Project:** Week 3 — French Lesson 001: Letter A (Amina)  
-**Date:** 2026-12-04  
-**Scope:** Read-only investigation of the existing Week 3 project environment.  
-**Constraints observed:** No packages installed, no models downloaded, no project files modified, and no paid APIs used.
+**Date:** 2026-12-04 (investigation); updated 2026-12-05 with Tiny vs Base human verification  
+**Scope:** Read-only investigation of the existing Week 3 project environment, followed by a local Tiny vs Base transcription comparison.  
+**Constraints observed at investigation:** No packages installed, no models downloaded, no project files modified, and no paid APIs used.  
+**Revision:** 2026-12-05 added the Tiny vs Base comparison and human-verification findings; sections 1–7 preserve the original investigation, and section 8 records the completed test.
 
 ## Summary
 
@@ -14,6 +15,7 @@
 - No audio/video reference files exist in the project folder or the repository clone; only images and documents are present.
 - French is a supported language for Whisper/faster-whisper in principle, but the current environment cannot run transcription without an installed package and a downloaded model.
 - The environment is CPU-only (no CUDA GPU). Small/medium Whisper models are feasible on CPU for short clips; larger models need more RAM and time.
+- A 7.93-second Amina clip was tested with faster-whisper Tiny and Base. Human listening confirmed "Regardez l'avion. Avion commence par A." Base without VAD matched; Base with VAD heard "1"; Tiny was incorrect. Human verification PASS for this clip; accuracy remains preliminary (one clip).
 
 ## 1. What is already installed
 
@@ -48,6 +50,7 @@
 - Repository clone: 111 files outside `.git`, including 48 PNGs, 34 Markdown files, 11 JSON files, 11 Python files, and 7 text files; no audio/video files.
 - No `.wav`, `.mp3`, `.m4a`, `.aac`, `.flac`, `.ogg`, `.oga`, `.opus`, `.mp4`, `.m4v`, `.mov`, `.mkv`, `.avi`, or `.webm` files were found.
 - The existing images are reference/screenshot material, not speech sources. There is no audio track to transcribe.
+- **Revision note:** The 2026-12-04 inventory predates the later addition of the original Amina reference video and the extracted test WAV; see section 8.
 
 ## 4. French transcription feasibility
 
@@ -79,8 +82,44 @@
 
 **Recommended:** Use the existing Python 3.10/Transformers path for the first model-download-only test, or `faster-whisper` if a standalone install is preferred. The immediate blockers are not French support or FFmpeg; they are the absence of a Whisper package/model and any reference audio/video file.
 
+**Post-test recommendation (2026-12-05):** Use faster-whisper Base with VAD disabled for further testing. Base without VAD matched the human-confirmed dialogue; Base with VAD heard "1"; Tiny was incorrect. Whisper accuracy remains preliminary because only this one clip has been verified.
+
 ## 7. Verification status
 
 - This report is based on read-only checks: tool/version commands, import checks, package metadata, file-system scans, and FFmpeg filter inspection.
-- No packages were installed, no models were downloaded, no project files were modified, and no paid APIs were used.
-- This report is the only new file created by the investigation: `Whisper_Investigation_Report.md` in `C:\Users\Missj\OneDrive\Desktop\Week3_Education_Project`.
+- Original investigation (2026-12-04): no packages were installed, no models were downloaded, no project files were modified, and no paid APIs were used.
+- Subsequent test (2026-12-05): faster-whisper 1.2.1 was installed in an isolated scratch venv; Tiny and Base models were downloaded; the original video, extracted WAV, and project files were not modified except this report. The original video and WAV hashes are unchanged.
+- Human verification: PASS for the single tested clip; Whisper accuracy is preliminary.
+- This report is the only new project file created by the investigation/update; the test venv, model cache, and temporary WAV remain outside the project.
+
+## 8. Human verification and Tiny vs Base comparison (2026-12-05)
+
+**Test input:** `Amina_pointing_at_chalkboard_af42fda4 (1).mp4` — 1,268,894 bytes, 7.93 seconds. The extracted 16 kHz mono WAV was 253,838 bytes.
+
+**Human-confirmed dialogue:**
+
+> "Regardez l'avion. Avion commence par A."
+
+**Raw transcripts (not corrected):**
+
+| System | VAD setting | Transcript |
+|---|---|---|
+| Tiny | Both settings produced the same text | `Regardez l'avion. Avion, comment se part ? Ah !` |
+| Base | Enabled | `Regardez l'avion. Avion commence par 1.` |
+| Base | Disabled | `Regardez l'avion. Avion commence par A.` |
+
+**Findings:**
+
+- **Tiny:** incorrect transcript; it did not match the human-confirmed dialogue.
+- **Base with VAD:** recognized the final A as "1" instead of "A".
+- **Base without VAD:** matched the human-confirmed dialogue exactly.
+- **Human verification:** **PASS** for this clip.
+- **Whisper accuracy:** **preliminary**; only one clip has been verified.
+- **Recommended setting for further testing:** **Base, VAD disabled**.
+
+**Integrity:** The original video and extracted WAV were not modified. Their SHA-256 values were rechecked after the test:
+
+- Original video: 1,268,894 bytes; `0cc8d0b4f6b39b7b64fd870faeaba614bec5e3ae05520467acd810a049ee6239`
+- Extracted WAV: 253,838 bytes; `05b30815a1b180362cfe4fa65396f52656cfbb7a62ecb3faf4b8376585a907fe`
+
+The test used the existing Python 3.10.11 venv and did not install another model or modify project files. The venv, model cache, and temporary WAV remain outside the project.
