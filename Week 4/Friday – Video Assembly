@@ -1,0 +1,94 @@
+# Friday – Video Assembly
+
+Part of the **NAN_EDUCATION** project (CP1 French, lesson `CP1_FR_001`).
+
+Assembles four 8-second AI-generated clips into one educational video, using **FFmpeg directly on Windows through PowerShell**. No other tools or coding assistants are needed.
+
+## Goals
+
+- Assemble four 8-second clips into an approximately 32-second video
+- Use FFmpeg directly in PowerShell
+- Keep audio levels consistent across clips
+- Add smooth transitions between clips
+- Export the final video as MP4
+
+## Clips
+
+| Order | File | Content |
+|---|---|---|
+| 1 | `CLIP_001.mp4` | Letter A |
+| 2 | `CLIP_002.mp4` | A comme avion |
+| 3 | `CLIP_003.mp4` | Counting 1 to 5 |
+| 4 | `CLIP_004.mp4` | Geometric shapes |
+
+Clips were generated in Google Flow (Veo 3.1 Lite, 16:9, 720p, 8 s).
+
+## Requirements
+
+- Windows with PowerShell
+- FFmpeg (includes `ffprobe`):
+
+```powershell
+winget install Gyan.FFmpeg
+```
+
+Close and reopen PowerShell after installing.
+
+## Usage
+
+1. Put `Assemble-Video.ps1` and the four clips in the same folder.
+2. Name the clips exactly `CLIP_001.mp4` to `CLIP_004.mp4`.
+3. Open PowerShell in that folder and run:
+
+```powershell
+powershell -ExecutionPolicy Bypass -File .\Assemble-Video.ps1
+```
+
+4. The result is saved as `CP1_FR_001_Final.mp4`.
+
+## What the script does
+
+1. **Normalizes each clip:** 1280x720, 24 fps, yuv420p, 48 kHz stereo audio.
+2. **Matches loudness:** each clip is normalized to -16 LUFS (`loudnorm`).
+3. **Reads real durations** with `ffprobe` and calculates the crossfade offsets.
+4. **Crossfades** picture (`xfade`) and sound (`acrossfade`) between clips.
+5. **Applies a final loudness pass** to the full audio.
+6. **Exports** H.264 + AAC MP4 with `faststart`, then removes temporary files.
+
+## Settings
+
+Edit these at the top of `Assemble-Video.ps1`:
+
+| Variable | Default | Meaning |
+|---|---|---|
+| `$Fade` | `0.4` | Crossfade length in seconds (must be above 0) |
+| `$Width` / `$Height` | `1280` / `720` | Output resolution |
+| `$Fps` | `24` | Output frame rate |
+| `$Output` | `CP1_FR_001_Final.mp4` | Output file name |
+
+## Result
+
+- 4 clips processed and exported
+- Final duration: **30.8 s** (four 8 s clips minus three 0.4 s crossfades)
+- Lower `$Fade` to `0.2` for about 31.4 s
+
+## Verification checklist
+
+- [ ] Clip order is correct (A, avion, counting, shapes)
+- [ ] Voice volume is consistent across all clips
+- [ ] No spoken word is cut off at the joins (about 7.6 s, 15.2 s, 22.8 s)
+- [ ] Board text is clear (A, 1 2 3 4 5, CERCLE TRIANGLE CARRÉ)
+
+## Known limitations
+
+- A crossfade can clip a word if the speaker is still talking at the edge of a clip. Lower `$Fade` if this happens.
+- Per-clip loudness normalization is single-pass, so levels are close but not perfectly identical.
+- Video files are not stored in this repository (see `.gitignore`).
+
+## Troubleshooting
+
+| Message | Fix |
+|---|---|
+| `Missing file: CLIP_001.mp4` | Clip is missing or misnamed. Check with `dir`. |
+| `ffmpeg not found` | Install FFmpeg, then reopen PowerShell. |
+| Script is disabled | Run with `-ExecutionPolicy Bypass` as shown above. |
