@@ -54,6 +54,128 @@ powershell -ExecutionPolicy Bypass -File .\Assemble-Video.ps1
 4. **Crossfades** picture (`xfade`) and sound (`acrossfade`) between clips.
 5. **Applies a final loudness pass** to the full audio.
 6. **Exports** H.264 + AAC MP4 with `faststart`, then removes temporary files.
+# Friday – Video Assembly: Project Log
+
+NAN_EDUCATION, CP1 French, lesson `CP1_FR_001` ("Apprendre la lettre A").
+
+> Items marked **TODO** must be filled in by you. They are things only you know (credits spent, screenshots, Drive links).
+
+---
+
+## 1. Daily experiments and screenshots
+
+| Date | Experiment | Result | Screenshot |
+|---|---|---|---|
+| TODO | CLIP_001 generation (letter A) | TODO | `screenshots/clip_001.png` |
+| TODO | CLIP_002 generation (A comme avion) | TODO | `screenshots/clip_002.png` |
+| TODO | CLIP_003 generation (counting 1 to 5) | TODO | `screenshots/clip_003.png` |
+| TODO | CLIP_004 generation (shapes) | TODO | `screenshots/clip_004.png` |
+| 2026-12-10 | FFmpeg assembly of the four clips | Success, 30.8 s MP4 | `screenshots/ffmpeg_done.png` |
+
+Suggested screenshots: the Flow generation screen for each clip, the PowerShell output ending in `Done: CP1_FR_001_Final.mp4 (duration 30.8 s)`, and the final video playing.
+
+---
+
+## 2. Prompts and generation settings
+
+### Settings (all clips)
+
+| Setting | Value |
+|---|---|
+| Tool | Google Flow |
+| Model | Veo 3.1 Lite |
+| Aspect ratio | 16:9 |
+| Resolution | 720p (the JSON says 1080p; 720p was used on purpose) |
+| Duration | 8 s |
+| Outputs | 1 |
+| Start frame | Pre-made board image (letter A, numbers 1 2 3 4 5, or shapes) |
+| Character | Amina (registered Flow character) |
+| Voice | "amina fr" (fr-FR) |
+
+### CLIP_001: Letter A
+
+```
+3D educational cartoon, bright Ivorian classroom with a green chalkboard and wooden furniture. Amina, a 7-year-old African girl and student helper with braids with colorful beads and a yellow dress, stands beside the chalkboard. The chalkboard shows only the large uppercase letter A, exactly as in the start image, without adding or changing anything. Within the first second, she turns to the chalkboard and points to the letter A, then looks back at the camera with a warm smile and keeps pointing gently at the A until the end. Medium shot, slow zoom in, holding the final framing for the full 8 seconds. Her lips sync naturally with the speech. She says in French, in a young, cheerful, clear, educational voice: "Bonjour les amis ! Aujourd'hui, nous allons apprendre la lettre A." The only text visible is the letter A on the board, with no other letters, no pictures or illustrations, no subtitles, no captions, no additional characters and no additional speech. Keep Amina's face, braids, yellow dress and the classroom identical throughout.
+```
+
+### CLIP_002: A comme avion
+
+TODO: paste the prompt you used.
+
+### CLIP_003: Counting 1 to 5
+
+```
+3D educational cartoon, bright Ivorian classroom with a green chalkboard and wooden furniture. Amina, a 7-year-old African girl and student helper with braids with colorful beads and a yellow dress, stands beside the chalkboard. The chalkboard shows the numbers 1 2 3 4 5 exactly as in the start image, without adding or changing anything. She smiles at the camera and encourages the children to count along, gesturing toward each number in order as she says it. Medium shot, slow zoom in. Her lips sync naturally with the speech. She says in French, in a young, cheerful, clear, educational voice: "Bonjour les enfants ! Comptons ensemble : un, deux, trois, quatre, cinq !" The only text visible is the numbers 1 2 3 4 5 on the board, with no subtitles, no captions, no additional characters and no additional speech. Keep Amina's face, braids, yellow dress and the classroom identical throughout.
+```
+
+### CLIP_004: Geometric shapes
+
+```
+3D educational cartoon, bright Ivorian classroom with a green chalkboard and wooden furniture. Amina, a 7-year-old African girl and student helper with braids with colorful beads and a yellow dress, stands beside the chalkboard. The chalkboard shows a circle, a triangle and a square with the words CERCLE, TRIANGLE and CARRÉ, exactly as in the start image, without adding or changing anything. She smiles at the camera and points to each shape in order from left to right as she names it: the circle, then the triangle, then the square. Medium shot, slow zoom in. Her lips sync naturally with the speech. She says in French, in a young, cheerful, clear, educational voice: "Découvrons les formes ! Voici un cercle, un triangle et un carré !" The only text visible is CERCLE, TRIANGLE and CARRÉ on the board, with no subtitles, no captions, no additional characters and no additional speech. Keep Amina's face, braids, yellow dress and the classroom identical throughout.
+```
+
+---
+
+## 4. Challenges encountered and solutions found
+
+| Challenge | Solution |
+|---|---|
+| Limited credits (30) | Wrote one careful prompt per clip, generated once, and judged before retrying. |
+| Veo draws on-screen text poorly | Used pre-made board images as start frames so the text is not generated by the model. |
+| JSON says 1080p, account setting was 720p | Used 720p for all clips and normalized them to the same size in FFmpeg. |
+| CLIP_003 JSON conflict: action mentions labelled objects with French words, but on-screen text is only "1 – 2 – 3 – 4 – 5" | Followed the on-screen text field; no French words written on the board. |
+| "Objects appear one by one" is not possible with a start frame | All items are already on the board in the start image. |
+| JSON `order` field repeats (1, 2, 1, 2) across scenes | Assembled by clip number (CLIP_001 to CLIP_004). |
+| Flow files had long auto-generated names | Renamed to `CLIP_001.mp4` to `CLIP_004.mp4` with `Rename-Item`. |
+| Script stopped with "Missing file" | Clips had not been copied into the folder yet; added and renamed them. |
+| Crossfades make the video shorter than 32 s | Accepted 30.8 s; `$Fade = 0.2` gives about 31.4 s. |
+
+---
+
+## 5. Individual clips and final video (Google Drive)
+
+| File | Drive link |
+|---|---|
+| CLIP_001.mp4 | TODO |
+| CLIP_002.mp4 | TODO |
+| CLIP_003.mp4 | TODO |
+| CLIP_004.mp4 | TODO |
+| CP1_FR_001_Final.mp4 | TODO |
+
+Set sharing to "Anyone with the link can view" if others need access.
+
+---
+
+## 6. FFmpeg commands used
+
+The script `Assemble-Video.ps1` runs these steps (shown here for one clip and for the final join, assuming each clip is exactly 8.0 s).
+
+**Step 1: normalize each clip (repeat for all four)**
+
+```powershell
+ffmpeg -y -i CLIP_001.mp4 `
+  -vf "scale=1280:720:force_original_aspect_ratio=decrease,pad=1280:720:(ow-iw)/2:(oh-ih)/2,fps=24,format=yuv420p,setsar=1" `
+  -af "loudnorm=I=-16:TP=-1.5:LRA=11,aresample=48000,aformat=channel_layouts=stereo" `
+  -c:v libx264 -preset medium -crf 18 -c:a aac -b:a 192k -ar 48000 _norm\CLIP_001.mp4
+```
+
+**Step 2: measure each clip's duration**
+
+```powershell
+ffprobe -v error -show_entries format=duration -of csv=p=0 _norm\CLIP_001.mp4
+```
+
+**Step 3: join with 0.4 s crossfades and export**
+
+```powershell
+ffmpeg -y -i _norm\CLIP_001.mp4 -i _norm\CLIP_002.mp4 -i _norm\CLIP_003.mp4 -i _norm\CLIP_004.mp4 `
+  -filter_complex "[0:v][1:v]xfade=transition=fade:duration=0.4:offset=7.6[v1];[v1][2:v]xfade=transition=fade:duration=0.4:offset=15.2[v2];[v2][3:v]xfade=transition=fade:duration=0.4:offset=22.8[v3];[0:a][1:a]acrossfade=d=0.4[a1];[a1][2:a]acrossfade=d=0.4[a2];[a2][3:a]acrossfade=d=0.4[a3];[a3]loudnorm=I=-16:TP=-1.5:LRA=11,aresample=48000[aout]" `
+  -map "[v3]" -map "[aout]" `
+  -c:v libx264 -preset slow -crf 18 -pix_fmt yuv420p `
+  -c:a aac -b:a 192k -ar 48000 -movflags +faststart CP1_FR_001_Final.mp4
+```
+
+**Result:** `Done: CP1_FR_001_Final.mp4 (duration 30.8 s)`
 
 ## Settings
 
