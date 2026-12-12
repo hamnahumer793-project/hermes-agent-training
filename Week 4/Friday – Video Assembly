@@ -132,20 +132,6 @@ TODO: paste the prompt you used.
 
 ---
 
-## 5. Individual clips and final video (Google Drive)
-
-| File | Drive link |
-|---|---|
-| CLIP_001.mp4 | TODO |
-| CLIP_002.mp4 | TODO |
-| CLIP_003.mp4 | TODO |
-| CLIP_004.mp4 | TODO |
-| CP1_FR_001_Final.mp4 | TODO |
-
-Set sharing to "Anyone with the link can view" if others need access.
-
----
-
 ## 6. FFmpeg commands used
 
 The script `Assemble-Video.ps1` runs these steps (shown here for one clip and for the final join, assuming each clip is exactly 8.0 s).
@@ -193,6 +179,14 @@ Edit these at the top of `Assemble-Video.ps1`:
 - 4 clips processed and exported
 - Final duration: **30.8 s** (four 8 s clips minus three 0.4 s crossfades)
 - Lower `$Fade` to `0.2` for about 31.4 s
+
+##Links
+https://drive.google.com/file/d/1OtDSiwaYCuHIF3RolOILzery-_wYiN7T/view?usp=drive_link
+https://drive.google.com/file/d/1tkAY0EO_iEelFdAfpt6xzppPiVndNJdv/view?usp=drive_link
+https://drive.google.com/file/d/1he6MLz9RHSA5Zh5j6uy94osYMVVTVPYF/view?usp=drive_link
+https://drive.google.com/file/d/1rWTXBdmm3wC3IXa2K3_2aZ7_d_DzLwOi/view?usp=drive_link
+https://drive.google.com/file/d/1ulensl5MAFMWqyu8Jd-_fC0sYs4rplQn/view?usp=drive_link
+
 
 ## Verification checklist
 
