@@ -1,0 +1,18 @@
+# How Hermes could help later (not built, only described)
+
+Things Hermes could do:
+- Fill the prompt template from the storyboard
+- Start the clips one at a time
+- Write the log (clip, time, credits)
+- Name, sort and upload the clips to Drive
+- Run the FFmpeg script and check the length, size and volume
+- Flag technical problems like silence or wrong size
+
+Things a person must still do:
+- Approve the lesson script and the translation
+- Approve any credit spending or bulk generation
+- Check pronunciation, lip sync, spelling and whether the clips match
+- Decide if a clip passes or fails
+- Approve the final videos before sharing
+
+For now Hermes, JSON work and API work stay paused, as the email said.
