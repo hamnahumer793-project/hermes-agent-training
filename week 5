@@ -1,0 +1,16 @@
+# Week 5: letter A lesson in French and English
+
+This folder has my work for Week 5. I made one short lesson about the letter A in French and in English, with the same cartoon girl (Amina) and the same classroom. Each video is about 30 seconds.
+
+## What is in this folder
+- storyboard.md: the four scenes with the French and English lines
+- prompt-template.md: the prompt I used in Google Flow
+- asset-links.md: Google Drive links to the clips and the final videos
+- qc-checklist.md: which clips passed or failed, and why
+- production-log.csv: how many clips and credits I used each day
+- ffmpeg-commands.md and assemble_pro.ps1: how I joined the clips in PowerShell
+- hermes-workflow.md: what could be automated later
+- final-report.md: summary of the week
+
+## Notes
+The videos are on Google Drive, not on GitHub. French clip 4 and English clip 3 still need to be remade. The French pronunciation has not been checked by a fluent speaker yet.
