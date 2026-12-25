@@ -6,4 +6,6 @@ I learned how to write clearer video prompts, keep a character looking the same,
 
 The hardest part was, The French still needs a proper review, and limited credits meant I couldn't retry as often as I liked.
 
+Personally I recommend the shared block and clips version of my french and french garden clips because it seems way little smoother than the english version.
+
 Next, I'd like to get the French checked and ask whether the garden lesson can be developed.
