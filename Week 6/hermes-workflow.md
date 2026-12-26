@@ -7,6 +7,14 @@ I keep one shared block for the classroom, board, Amina and voice. It stays the 
 
 I think this will help keep the scene consistent and reduce problems like overlapping or the letter A moving. I still need to check every clip, because the block can't guarantee a correct result.
 
+## Using reference pictures
+
+At first, I only used a classroom picture, an Amina picture and the voice. I noticed that the airplane on the board changed shape from clip to clip.
+
+To fix this, I made a picture of the board with the airplane and added it in Google Flow with my prompt. This helped keep the airplane's shape the same across the clips. I did the same for the garden: I made one garden picture and used it in every clip so the garden would stay the same.
+
+I would prepare and approve the reference pictures before generating any clips. Each clip would use the same pictures, together with the shared block. I would still check every clip, because references help with consistency but can't guarantee it.
+
 ## Steps
 1. I approve the script.
 2. Hermes puts the shared block together with one clip part.
